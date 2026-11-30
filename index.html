@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Crypto Council Dashboard</title>
 <meta name="description" content="Hội đồng 12 thành viên · chỉ báo đa khung · biểu đồ TradingView realtime · funding history — BTC/ETH/SOL/BNB." />
-<script src="https://s3.tradingview.com/tv.js"></script>
 <!-- lightweight-charts: thư viện chart mã nguồn mở của chính TradingView. Cần nó vì widget
      nhúng free KHÔNG nạp được Pine script (tài liệu widget của TV: "It is not possible to add
      pine scripts to widgets at this time"), nên chỉ báo tự viết phải tự vẽ.
@@ -679,18 +678,42 @@ let chartKey = null; // symbol+studies đang vẽ — chỉ tạo lại widget k
 function makeChart(){
   const c = state.data.coins[state.coin]; if(!c) return;
   chartKey = c.tvSymbol + "|" + state.studies.join(",");
-  $("tv_chart").innerHTML="";
-  new TradingView.widget({
-    container_id:"tv_chart", autosize:true, symbol:c.tvSymbol, interval:"240",
-    timezone:"Asia/Ho_Chi_Minh", theme:state.theme, style:"1", locale:"vi_VN",
-    toolbar_bg:"rgba(0,0,0,0)", enable_publishing:false, allow_symbol_change:true,
+  // Nhúng kiểu CHÍNH THỨC MỚI (Advanced Chart widget, nội dung từ tradingview-widget.com) thay cho tv.js +
+  // TradingView.widget cũ (s.tradingview.com/widgetembed): 30/11/2026 trên Chrome của anh kiểu cũ ra khung trắng
+  // (iframe tạo được nhưng nội dung bị chặn) trong khi trình duyệt khác vẫn vẽ bình thường.
+  const box = $("tv_chart");
+  box.innerHTML = "";
+  const wrap = document.createElement("div");
+  wrap.className = "tradingview-widget-container"; wrap.style.cssText = "height:100%;width:100%";
+  const inner = document.createElement("div");
+  inner.className = "tradingview-widget-container__widget"; inner.style.cssText = "height:100%;width:100%";
+  wrap.appendChild(inner);
+  const s = document.createElement("script");
+  s.type = "text/javascript"; s.async = true;
+  s.src = "https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js";
+  s.text = JSON.stringify({
+    autosize:true, symbol:c.tvSymbol, interval:"240", timezone:"Asia/Ho_Chi_Minh",
+    theme:state.theme, style:"1", locale:"vi_VN", allow_symbol_change:true,
     hide_top_toolbar:false, hide_side_toolbar:false, withdateranges:true, details:false,
     // TRÙNG VOLUME: widget TV tự vẽ volume sẵn, nên bật thêm chip "Vol"
     // (Volume@tv-basicstudies) là ra HAI volume — một chồng trên nến, một pane riêng.
     // hide_volume:true tắt cái mặc định của TV, để chip "Vol" thành công tắc DUY NHẤT.
-    hide_volume:true,
-    studies: state.studies,
+    hide_volume:true, studies: state.studies, support_host:"https://www.tradingview.com",
   });
+  wrap.appendChild(s);
+  box.appendChild(wrap);
+  tvWatch(box, chartKey);
+}
+// Widget không dựng được iframe sau 12 giây (script bị chặn / mất mạng) → hiện hướng dẫn + nút sang biểu đồ QQE,
+// thay vì để khung trắng không lời giải thích.
+function tvWatch(box, key){
+  setTimeout(()=>{
+    if(chartKey !== key || state.chartMode !== "tv" || box.querySelector("iframe")) return;
+    box.innerHTML = `<div style="height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:20px;color:var(--faint)">`+
+      `<div>⚠️ Không tải được biểu đồ TradingView — trình duyệt hoặc tiện ích chặn quảng cáo / bảo mật đang chặn <code>tradingview.com</code>.</div>`+
+      `<div style="font-size:12px">Thêm <code>thoaip.github.io</code> vào danh sách cho phép của tiện ích, hoặc dùng biểu đồ dự phòng:</div>`+
+      `<button class="chip on" onclick="setChartMode('qqe')">Chuyển sang QQE signals</button></div>`;
+  }, 12000);
 }
 // Chỉ tạo lại widget khi symbol/studies đổi (đổi coin / bật-tắt chip) — refresh data KHÔNG đụng chart
 // → chỉ báo anh tự add trên chart KHÔNG bị mất mỗi lần cập nhật nữa.
