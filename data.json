@@ -11015,14 +11015,14 @@
   "equity": 11197.37,
   "buyHold": 7758.59,
   "council": 9422.46,
-  "updatedAt": "2026-11-29T00:34:54+00:00",
-  "runs": 41,
-  "errors": 5,
+  "updatedAt": "2026-11-30T01:36:04+00:00",
+  "runs": 42,
+  "errors": 6,
   "lastError": {
-   "at": "2026-11-16T12:24:55+00:00",
+   "at": "2026-11-30T01:35:46+00:00",
    "stage": "agents",
-   "msg": "OpenAIConnectionError: Connection error.",
-   "logTail": "nput)],\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<6 lines>...\n        **kwargs,\n        ^^^^^^^^^\n    ).generations[0][0],\n    ^\n  File \"D:\\tvenv\\tauric-venv-9fa1196\\Lib\\site-packages\\langchain_core\\language_models\\chat_models.py\", line 1920, in generate_prompt\n    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)\n           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\tvenv\\tauric-venv-9fa1196\\Lib\\site-packages\\langchain_core\\language_models\\chat_models.py\", line 1727, in generate\n    self._generate_with_cache(\n    ~~~~~~~~~~~~~~~~~~~~~~~~~^\n        m,\n        ^^\n    ...<2 lines>...\n        **kwargs,\n        ^^^^^^^^^\n    )\n    ^\n  File \"D:\\tvenv\\tauric-venv-9fa1196\\Lib\\site-packages\\langchain_core\\language_models\\chat_models.py\", line 2065, in _generate_with_cache\n    result = self._generate(\n        messages, stop=stop, run_manager=run_manager, **kwargs\n    )\n  File \"D:\\tvenv\\tauric-venv-9fa1196\\Lib\\site-packages\\langchain_openai\\chat_models\\base.py\", line 2001, in _generate\n    _handle_openai_api_error(e)\n    ~~~~~~~~~~~~~~~~~~~~~~~~^^^\n  File \"D:\\tvenv\\tauric-venv-9fa1196\\Lib\\site-packages\\langchain_openai\\chat_models\\base.py\", line 748, in _handle_openai_api_error\n    raise OpenAIConnectionError(message=e.message, request=e.request) from e\nlangchain_openai.chat_models.base.OpenAIConnectionError: Connection error.\nDuring task with name 'Bear Researcher' and id '3937605d-9f7c-04d9-a22d-fd1e1efb8f0f'\n"
+   "msg": "APIStatusError: Error code: 402 - Available balance: -6.4681 credits, Minimum required: 0.1 credits (request_id: 071b9787-70c9-4e17-9c8c-2fb6a6f5e9bf)",
+   "logTail": "erate\n    raw_response = self.client.with_raw_response.create(**payload)\n  File \"D:\\tvenv\\tauric-venv-9fa1196\\Lib\\site-packages\\openai\\_legacy_response.py\", line 364, in wrapped\n    return cast(LegacyAPIResponse[R], func(*args, **kwargs))\n                                      ~~~~^^^^^^^^^^^^^^^^^\n  File \"D:\\tvenv\\tauric-venv-9fa1196\\Lib\\site-packages\\openai\\_utils\\_utils.py\", line 298, in wrapper\n    return func(*args, **kwargs)\n  File \"D:\\tvenv\\tauric-venv-9fa1196\\Lib\\site-packages\\openai\\resources\\chat\\completions\\completions.py\", line 1611, in create\n    return self._post(\n           ~~~~~~~~~~^\n        \"/chat/completions\",\n        ^^^^^^^^^^^^^^^^^^^^\n    ...<53 lines>...\n        stream_cls=Stream[ChatCompletionChunk],\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"D:\\tvenv\\tauric-venv-9fa1196\\Lib\\site-packages\\openai\\_base_client.py\", line 1474, in post\n    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))\n                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\tvenv\\tauric-venv-9fa1196\\Lib\\site-packages\\openai\\_base_client.py\", line 1248, in request\n    raise self._make_status_error_from_response(err.response) from None\nopenai.APIStatusError: Error code: 402 - Available balance: -6.4681 credits, Minimum required: 0.1 credits (request_id: 071b9787-70c9-4e17-9c8c-2fb6a6f5e9bf)\nDuring task with name 'Portfolio Manager' and id '526a5ac1-87ea-03df-8f34-af08c4d2cc1d'\n"
   },
   "signalCounts": {
    "Sell": 1,
@@ -11030,401 +11030,26 @@
    "Hold": 5
   },
   "last": {
-   "perpSide": "SHORT",
+   "perpSide": null,
    "perpOrder": null,
-   "tradeDate": "2026-11-28",
-   "at": "2026-11-29T00:06:21+00:00",
-   "signal": "Underweight",
-   "price": 59190.3,
-   "equity": 11197.37,
+   "tradeDate": "2026-11-29",
+   "at": "2026-11-30T01:35:46+00:00",
+   "signal": null,
+   "price": 60393.2,
    "order": null,
-   "error": null,
-   "stage": null,
-   "reason": "**Rating**: Underweight\n\n**Executive Summary**: \nToday (next 24h): Expect BTC-USD to exhibit high volatility within a $57,750–$62,250 range, dictated by a $2,888 ATR. The immediate structural bias remains lower as long as price stays below the 10 EMA at $61,213, but the deeply oversold 1D RSI (25.7) and positive MACD histogram signal exhaustion and severe mean-reversion risk. A daily close above $61,800 would invalidate the near-term bear structure and force a full exit before the next review, while a break below $57,750 opens the path toward the $53,814 Bollinger Lower Band. I am maintaining ",
-   "agents": [
-    {
-     "key": "market",
-     "label": "Market Analyst",
-     "rating": null,
-     "text": "BTC-USD Technical Analysis Report — November 28, 2026 --- Executive Summary BTC-USD is in a **severe bearish downtrend** that accelerated from early November 2026, shedding over 30% from its October high of ~$86,800 to the current close of **$59,374.20**. All major trend, momentum, and volatility indicators confirm a d",
-     "chars": 10548,
-     "stance": "Giảm",
-     "summary": "Thị trường đang trong xu hướng giảm mạnh với giá ~$59.374, nhưng các chỉ báo cho thấy áp lực bán có thể đang kiệt sức. Xu hướng chính vẫn giảm, cần thận trọng với tín hiệu hồi phục.",
-     "points": [
-      "RSI ở mức 25,69 cho thấy điều kiện quá bán cực độ.",
-      "MACD Histogram chuyển dương +98,49 báo hiệu giảm tốc.",
-      "Giá dưới MA50 ($73.876) và MA200 ($71.765), rủi ro death cross."
-     ],
-     "vi": "# Báo Cáo Phân Tích Kỹ Thuật BTC-USD — Ngày 28 tháng 11 năm 2026\n\n---\n\n## Tóm lược điều hành\n\nBTC-USD đang trong **xu hướng giảm mạnh nghiêm trọng** đã tăng tốc từ đầu tháng 11 năm 2026, giảm hơn 30% từ đỉnh tháng 10 ở mức ~$86,800 xuống mức đóng cửa hiện tại là **$59,374,20**. Tất cả các chỉ báo xu hướng, động lượng và biến động chính đều xác nhận một môi trường quá bán sâu và biến động cao. Tuy nhiên, những dấu hiệu sớm về việc giảm tốc động lượng đang xuất hiện, đáng chú ý nhất là thanh histogram MACD dương và RSI cực đoan kéo dài có thể đang tiến gần ngưỡng cạn kiệt. Các nhà giao dịch nên tiếp cận thận trọng: xu hướng vẫn vững chắc theo hướng giảm, nhưng các mô hình đảo chiều trái hướng có thể đang hình thành đối với những người có khẩu vị rủi ro và quy mô vị thế phù hợp.\n\n---\n\n## Các chỉ báo được chọn & Lý do\n\nTám chỉ báo đã được chọn để cung cấp những phân tích bổ sung, không trùng lặp trên các khía cạnh động lượng, xu hướng (đa khung thời gian), biến động và phân tích mức hỗ trợ:\n\n| # | Chỉ báo | Danh mục | Tại sao nó liên quan |\n|---|-----------|----------|-------------------|\n| 1 | **RSI** | Động lượng | Cảnh báo điều kiện quá bán cực đại; hiện tại ở mức 25,69, sâu dưới ngưỡng 30. |\n| 2 | **MACD** | Động lượng | Đo lường động lượng định hướng; hiện tại ở mức -4.333,62, xác nhận áp lực giảm mạnh. |\n| 3 | **MACD Histogram (macdh)** | Động lượng | Thể hiện sự tăng/giảm tốc động lượng; chuyển sang dương ở mức 98,49, gợi ý đà giảm đang chậm lại. |\n| 4 | **Close 10 EMA** | Đường trung bình động (Ngắn hạn) | Nắm bắt hướng xu hướng gần nhất; giá đang thấp hơn ~$1.839 so với nó, xác nhận động lượng giảm ngắn hạn. |\n| 5 | **Close 50 SMA** | Đường trung bình động (Trung hạn) | Thước đo xu hướng trung hạn; giá đang thấp hơn ~$14.502 so với nó, xác nhận xu hướng giảm trung hạn. |\n| 6 | **Close 200 SMA** | Đường trung bình động (Dài hạn) | Thước đo xu hướng dài hạn; giá đang thấp hơn ~$12.391 so với nó. 50 SMA ($73.876) vẫn nằm trên 200 SMA ($71.765), nhưng chúng đang hội tụ — cần theo dõi giao cắt tử thần. |\n| 7 | **ATR** | Biến động | Đo lường biến động hiện tại ở mức $2.887,74; thiết yếu để đặt lệnh dừng lỗ và điều chỉnh quy mô vị thế. |\n| 8 | **Bollinger Lower Band (boll_lb)** | Biến động | Mức hỗ trợ động tại $53.814,41; giá đang cao hơn ~$5.560 so với nó, cho thấy vẫn còn khoảng trống để giảm thêm trước khi chạm dải dưới. |\n\n---\n\n## Phân tích chi tiết\n\n### 1. Hành động giá & Quỹ đạo gần đây\n\nBTC-USD đóng cửa ở mức **$59.374,20** vào ngày 28 tháng 11 năm 2026, sau khi mở cửa tại $59.924,20, đạt đỉnh $60.264,90 và đáy $58.943,10. Biên độ trong ngày là ~$1.322, phản ánh sự biến động tiếp diễn.\n\nBối cảnh rộng hơn là một đợt điều chỉnh mạnh từ đỉnh ngày 4 tháng 11 ở mức **$80.508** — mức giảm khoảng **26,2%** trong chưa đầy một tháng. Đợt giảm mạnh nhất trong một ngày duy nhất xảy ra vào ngày 14 tháng 11, khi giá lao xuống **$64.155**, tiếp theo là một đợt giảm nữa xuống đáy gần nhất là **$57.758** vào ngày 20 tháng 11 (mức đóng cửa thấp nhất trong cửa sổ 6 tháng). Một đợt phục hồi ngắn ngày 21–23 tháng 11 đã đẩy giá trở lại ~$61.273, nhưng đà phục hồi đã phai nhạt, với giá tiếp tục trôi xuống thấp hơn.\n\n### 2. Phân tích Động lượng\n\n#### RSI: Quá bán sâu, Tín hiệu cạn kiệt tiềm năng\n\n- **RSI hiện tại: 25,69** — thấp hơn nhiều so với ngưỡng quá bán truyền thống là 30.\n- RSI đã bị mắc kẹt trong dải 17–30 kể từ ngày 10 tháng 11, với đáy cực đoan **17,40** được ghi nhận vào ngày 20 tháng 11.\n- Mức quá bán kéo dài này là bất thường và cho thấy áp lực bán đã không ngừng nghỉ. Tuy nhiên, các mức RSI kéo dài dưới 20–25 thường báo trước các cú bật lên hồi quy trung bình, ngay cả trong xu hướng giảm rộng.\n- **Thận trọng**: Trong xu hướng giảm mạnh, RSI có thể duy trì trạng thái quá bán trong thời gian dài. Một đường chéo cắt lên trên 30 sẽ là xác nhận đầu tiên cho việc động lượng bình thường hóa.\n\n#### MACD: Động lượng giảm mạnh, nhưng đang chậm lại\n\n- **Đường MACD: -4.333,62** — âm sâu, xác nhận động lượng giảm mạnh.\n- **Đường Tín hiệu MACD: -4.432,11** — cũng âm sâu.\n- **Histogram MACD: +98,49** — đây là tín hiệu đáng chú ý nhất. Histogram vừa chuyển từ âm sang dương (nó là +25,26 vào ngày 27/11 và -84,72 vào ngày 26/11). Điều này cho thấy tốc độ động lượng giảm đang **chậm lại** — đường MACD đang hội tụ về đường tín hiệu từ phía dưới.\n- **Hệ quả**: Mặc dù đường MACD vẫn ở xa dưới 0 (chưa có tín hiệu tăng), histogram dương gợi ý rằng áp lực bán tồi tệ nhất có thể đang dịu đi. Đây là một tín hiệu phân kỳ sớm, chưa được xác nhận.\n\n### 3. Phân tích Xu hướng Đa khung thời gian\n\n#### 10 EMA: Căn chỉnh giảm ngắn hạn\n\n- **10 EMA: $61.212,86** — giá ($59.374) đang giao dịch **thấp hơn $1.839** so với 10 EMA.\n- 10 EMA đã dốc xuống liên tục từ ngày 1 tháng 11, đóng vai trò là mức kháng cự động. Giá đã không đóng cửa trên 10 EMA kể từ ngày 3 tháng 11.\n- Một phiên đóng cửa bền vững trên 10 EMA sẽ là tín hiệu tăng ngắn hạn đầu tiên, nhưng vẫn chưa xuất hiện.\n\n#### 50 SMA so với 200 SMA: Giảm trung hạn, Rủi ro Giao cắt tử thần\n\n- **50 SMA: $73.876,52** — giá đang thấp hơn **$14.502** so với mức này.\n- **200 SMA: $71.765,32** — giá đang thấp hơn **$12.391** so với mức này.\n- **Quan sát quan trọng**: 50 SMA hiện đang **cao hơn** 200 SMA khoảng ~$2.111, nhưng khoảng cách đang thu hẹp nhanh chóng. 50 SMA đã giảm từ ~$82.061 (30/10) xuống mức hiện tại, trong khi 200 SMA trôi xuống chậm hơn từ ~$73.179. Nếu quỹ đạo này tiếp tục, một **giao cắt tử thần** (50 SMA cắt xuống dưới 200 SMA) là sắp xảy ra và sẽ củng cố thêm triển vọng cấu trúc giảm.\n\n### 4. Phân tích Biến động\n\n#### ATR: Biến động cao đòi hỏi lệnh dừng rộng hơn\n\n- **ATR: $2.887,74** — đây là mức ATR cao, phản ánh các biến động giá bạo lực của những tuần gần đây.\n- ATR đã tăng vọt từ ~$2.000 vào đầu tháng 10 lên trên $3.100 vào giữa tháng 11, và kể từ đó đã giảm nhẹ.\n- **Hàm ý thực tế**: Một lệnh dừng lỗ chuẩn 1x ATR sẽ yêu cầu biên độ đệm ~$2.888. Đối với vị thế mua gần mức hiện tại, một lệnh dừng dưới $56.500 là phù hợp. Đối với vị thế bán khống, cần lệnh dừng trên $62.250. Quy mô vị thế nên được giảm tương ứng.\n\n#### Dải Bollinger: Giá trong kênh dải dưới\n\n- **Dải Bollinger Dưới: $53.814,41**\n- **Dải Bollinger Giữa: $64.459,94**\n- **Dải Bollinger Trên: $75.105,48**\n- Giá hiện tại ($59.374) đang giao dịch ở nửa dưới của kênh Bollinger, gần dải dưới hơn dải giữa. Điều này xác nhận xu hướng giảm nhưng cũng cho thấy giá vẫn chưa chạm mức hỗ trợ dải dưới cực đoan tại $53.814.\n- Nếu giá chạm hoặc phá vỡ dải dưới, nó có thể báo hiệu một đáy bán tháo hoặc khởi đầu của một đợt phân rã bền vững.\n\n### 5. Bối cảnh Khối lượng\n\nDữ liệu cổ phiếu cho thấy khối lượng tăng đột biến đáng kể trong đợt bán tháo:\n- Ngày 20 tháng 11 (đáy tại $58.952,70): Khối lượng **$1,36B** — đỉnh giống dấu hiệu bán tháo.\n- Ngày 13–14 tháng 11: Khối lượng lần lượt là **$1,11B** và **$1,01B** — xác nhận niềm tin bán mạnh.\n- Ngày 5 tháng 11 (đợt phá vỡ từ $80k): Khối lượng **$1,18B** — ngày phân phối ban đầu.\n\nNhững đỉnh khối lượng này xác nhận rằng đợt giảm không phải là đợt thanh khoản loãng mà liên quan đến áp lực bán đáng kể.\n\n---\n\n## Các Mức Hỗ trợ & Kháng cự Chính\n\n| Mức | Giá | Mô tả |\n|-------|-------|-------------|\n| **Hỗ trợ trực tiếp** | $58,943 | Đáy ngày 28/11 / Đáy trong ngày 20/11 là $57,758 |\n| **Dải Bollinger Dưới** | $53,814 | Hỗ trợ động; phá vỡ có thể kích hoạt bán tháo hoảng loạn hơn |\n| **Kháng cự trực tiếp** | $61,213 | 10 EMA — giá phải giành lại mức này để báo hiệu ổn định ngắn hạn |\n| **Kháng cự trung hạn** | $64,460 | Dải Bollinger Giữa / vùng tâm lý $65k |\n| **Kháng cự chính** | $71,765 | 200 SMA — cần giành lại để có bất kỳ sự đảo chiều cấu trúc tăng nào |\n\n---\n\n## Nhận định Giao dịch Khả thi\n\n### Đối với phe Gấu (Theo xu hướng)\n- Xu hướng giảm vững chắc trên mọi khung thời gian. Vị thế bán khống vẫn được ủng hộ nhưng đã ở giai đoạn muộn của đợt di chuyển.\n- Cân nhắc chốt lời một phần cho vị thế bán khống gần mức hiện tại; histogram MACD dương và RSI cực đoan gợi ý rủi ro bật lại.\n- Di chuyển lệnh dừng lỗ dùng 1x ATR (~$2.888) — lệnh dừng trên $62.250 bảo vệ chống lại cú ép khống ngắn.\n- Theo dõi giao cắt tử thần (50 SMA cắt xuống dưới 200 SMA) như xác nhận giảm bổ sung, nhưng lưu ý đây là tín hiệu trễ.\n\n### Đối với phe Bò (Trái hướng / Hồi quy trung bình)\n- RSI ở 25,69 và histogram MACD dương gợi ý sự cạn kiệt quá bán, nhưng **chưa có tín hiệu đảo chiều xác nhận**.\n- Có thể thử điểm vào rủi ro cao gần Dải Bollinger Dưới ($53.814) với lệnh dừng chặt dưới $51.000.\n- **Chờ xác nhận**: Đóng cửa ngày trên 10 EMA ($61.213) và RSI cắt lên trên 30 sẽ cung cấp xác nhận tăng đầu tiên.\n- Quy mô vị thế nên rất nhỏ — đây là giao dịch ngược xu hướng trong đà giảm mạnh.\n\n### Quản lý Rủi ro\n- ATR ở $2.888 đòi hỏi lệnh dừng rộng. Giảm quy mô vị thế xuống 50–60% mức bình thường để tính đến biến động cao.\n- Tránh trung bình giá xuống cho vị thế mua nếu không có tín hiệu đảo chiều xác nhận — BTC đã cho thấy mô hình bật lại ngắn hạn theo sau là bán tháo mới.\n- Giám sát khối lượng trong mọi nỗ lực phục hồi; đợt phục hồi với khối lượng giảm dần rất có thể là bẫy tăng giá.\n\n---\n\n## Bảng Tóm tắt\n\n| Chỉ số | Giá trị | Tín hiệu |\n|--------|-------|--------|\n| **Đóng cửa (2026-11-28)** | $59.374,20 | — |\n| **RSI (14)** | 25,69 | ⚠️ Quá bán sâu — theo dõi rủi ro bật lại |\n| **MACD** | -4.333,62 | 🔴 Động lượng giảm mạnh |\n| **Histogram MACD** | +98,49 | 🟡 Động lượng giảm chậm lại (phân kỳ sớm) |\n| **10 EMA** | $61.212,86 | 🔴 Giá dưới — Giảm ngắn hạn |\n| **50 SMA** | $73.876,52 | 🔴 Giá thấp hơn đáng kể — Giảm trung hạn |\n| **200 SMA** | $71.765,32 | 🔴 Giá dưới — Giảm dài hạn; rủi ro giao cắt tử thần |\n| **ATR (14)** | $2.887,74 | 🔴 Biến động cao — Giảm quy mô vị thế |\n| **Dải Bollinger Dưới** | $53.814,41 | 🟡 Hỗ trợ động — ~$5.560 dưới giá hiện tại |\n| **Kết luận Xu hướng** | — | 🔴 **Xu hướng giảm mạnh** với dấu hiệu cạn kiệt sớm |\n\n---\n\n**Đánh giá cuối cùng**: BTC-USD đang trong xu hướng giảm mạnh, có độ tin cậy cao. Cấu hình kỹ thuật áp đảo tiêu cực trên tất cả khung thời gian. Tuy nhiên, sự kết hợp giữa RSI cực đoan, đường cắt chéo histogram MACD dương và khối lượng tăng cao tại các đáy gần đây gợi ý thị trường có thể đang tiến gần điểm cạn kiệt ngắn hạn. Các nhà giao dịch nên cực kỳ thận trọng: vị thế bán khống theo xu hướng nên di chuyển lệnh dừng và chuẩn bị cho rủi ro bật lại, trong khi vị thế mua ngược xu hướng nên chờ xác nhận (đóng cửa trên 10 EMA + RSI > 30) trước khi cam kết vốn. Quản lý rủi ro thông qua lệnh dừng dựa trên ATR và giảm quy mô vị thế là thiết yếu trong môi trường này."
-    },
-    {
-     "key": "sentiment",
-     "label": "Sentiment Analyst",
-     "rating": null,
-     "text": "**Overall Sentiment:** **Bearish** (Score: 3.0/10) **Confidence:** High Source-by-Source Breakdown 1. News Headlines (Institutional & Macro Framing) — Bearish Institutional and macro coverage of BTC-USD is overwhelmingly negative for the immediate timeframe. The dominant narrative centers on severe liquidity drains and",
-     "chars": 6758,
-     "stance": "Giảm",
-     "summary": "Tâm lý tiêu cực với chỉ số Sợ hãi ở mức 10. Dòng tiền tổ chức rút lui và thanh khoản co lại mạnh, dù nhà đầu tư nhỏ lẻ đang cố gom vị thế Long.",
-     "points": [
-      "Chỉ số Fear & Greed chạm mức 10 liên tục 8 ngày.",
-      "ETF rút ròng $5,8 tỷ tháng 11, stablecoin giảm 5,45%.",
-      "Tỷ lệ Long/Short OKX đạt 3,11, báo hiệu rủi ro thanh lý."
-     ],
-     "vi": "**Tâm lý tổng thể:** **Thiên giảm (Bearish)** (Điểm: 3,0/10)\n**Độ tin cậy:** Cao\n\n## Phân tích theo từng nguồn\n\n### 1. Tiêu đề Tin tức (Khung thể chế & Vĩ mô) — Thiên giảm\nTin tức thể chế và vĩ mô về BTC-USD mang tính tiêu cực áp đảo cho khung thời gian gần. Câu chuyện chủ đạo xoay quanh việc rút cạn thanh khoản nghiêm trọng và cấu trúc thị trường bị phá vỡ:\n* **ETF & Bán tháo Cá voi:** Tháng 11 chứng kiến $5,8B dòng tiền rút ròng khỏi ETF spot, trong khi dữ liệu on-chain nổi bật việc cá voi xả 20.000 BTC. FX Empire và Investing.com lưu ý giá có rủi ro giảm về $50.000 sau đợt phục hồi thất bại.\n* **Suy thoái Vĩ mô:** CCN báo cáo cung tiền M2 toàn cầu đã thu hẹp 0,8% trong 30 ngày, báo hiệu thanh khoản vĩ mô đang suy giảm đối với tài sản rủi ro. DefiLlama xác nhận thanh khoản cụ thể cho crypto đang co lại, với tổng cung stablecoin giảm 5,45% theo tháng.\n* **Căng thẳng Cấu trúc:** Blockspace báo cáo lợi nhuận khai thác (hashprice) đã chạm mức thấp nhất mọi thời đại khi BTC-USD lùi về vùng $58.000-$60.000. Peter Brandt tuyên bố chu kỳ 4 năm lịch sử của Bitcoin đã \"ra khỏi cửa sổ\", cảnh báo khả năng trượt xuống vùng $30.000 thấp.\n* **Câu chuyện Ngược:** Phe bò dài hạn (CEO Coinbase Brian Armstrong, Michaël van de Poppe) vẫn dự phóng mục tiêu $100.000-$400.000 vào năm 2027-2030, nhưng những mục tiêu này dựa trên giai đoạn bán tháo ngắn hạn đau đớn trước khi đợt phục hồi do Fed dẫn dắt có thể bắt đầu.\n\n### 2. Mạng xã hội (StockTwits & Reddit/Santiment) — Hỗn hợp / Bẫy Nhà đầu tư nhỏ lẻ\n* **StockTwits:** Nhà đầu tư nhỏ lẻ cho thấy thiên hướng thiên tăng bề ngoài (42% Tăng so với 15% Giảm), nhưng cỡ mẫu nhỏ (26 tin nhắn). Các bài đăng chủ yếu cố gắng bắt đáy (\"đảo chiều tăng lên sẽ rất dữ dội\", \"cuộc tấn công bán khống đang diễn ra\"), điều này trong lịch sử phù hợp với nhà đầu tư nhỏ lẻ mắc bẫy cố bắt dao rơi trong xu hướng giảm vĩ mô.\n* **Reddit/Santiment:** Nguồn cấp Reddit trực tiếp không khả dụng, nhưng tổng hợp có giấy phép của Santiment làm nổi bật các từ thịnh hành như \"prop\", \"trading\" và \"scam\". Phân tích ngữ cảnh cho thấy các thuật ngữ này gắn chặt với sự sụp đổ của token liên quan đến Trump (WLFI giảm >50%, USD1 mất neo) hơn là niềm tin giá trực tiếp BTC-USD, phản ánh sự mất niềm tin rộng hơn vào tính toàn vẹn thị trường crypto.\n\n### 3. Bản tin Telegram (Dòng tiền & Tiêu đề) — Thiên giảm / Sợ hãi Cao\n* **Chỉ số Sợ hãi:** WatcherGuru báo cáo Chỉ số Sợ hãi & Tham lam Crypto đã lao xuống 10, cho thấy \"Sợ hãi Cực độ\".\n* **Cú sốc Vĩ mô:** Tiêu đề nhấn mạnh sự thất bại của United Fidelity Bank ($6B), bổ sung thêm nỗi lo bất ổn tài chính truyền thống.\n* **Dòng tiền On-Chain:** Whale Alert ghi nhận các dịch chuyển BTC-USD khổng lồ, bao gồm 7.500 BTC di chuyển từ quỹ Binance SAFU và 1.200 BTC chuyển sang Coinbase. Những dịch chuyển quy mô lớn này, kết hợp với sự sụp đổ của token Trump, nhấn mạnh một môi trường hỗn loạn, tránh né rủi ro.\n\n### 4. Phí tài trợ & Định vị (Phái sinh & Thanh lý) — Thiên giảm\nDữ liệu định vị cứng xác nhận rằng trong khi nhà đầu tư nhỏ lẻ đang mua đáy, các định chế và nhà tạo lập thị trường đang bán hoặc phòng ngừa mạnh mẽ:\n* **Tập trung nhỏ lẻ:** Tỷ lệ tài khoản mua/bán trên OKX đã tăng từ 2,22 lên 3,11 trong tuần qua. Tỷ lệ trên 3,0 cho thấy sự tập trung cực đoan của nhỏ lẻ ở phe mua, thường đóng vai trò nhiên liệu thiên giảm trái ngược trong xu hướng giảm.\n* **Bên bán Tích cực:** Tỷ lệ mua/bán taker trên OKX ở mức 0,96 (<1,0), nghĩa là người bán thị trường liên tục tích cực hơn người mua.\n* **Phòng ngừa Phái sinh:** Tỷ lệ put/call khối lượng options 24h trên Deribit là 1,34, cho thấy nhu cầu lớn về bảo vệ downside. Biến động ngầm (DVOL) đang tăng lên 54,5, cho thấy nỗi sợ hãi và hoạt động phòng ngừa gia tăng.\n* **Thanh lý:** Vị thế mua đang bị thanh lọc có hệ thống. Hyperliquid ghi nhận $7,08M thanh lý vị thế mua so với $95k vị thế bán trong 24 giờ. OKX ghi nhận $4M thanh lý vị thế mua so với $1M vị thế bán. Phí tài trợ chủ yếu bằng phẳng (+0,0022%加权) hoặc âm trên Hyperliquid (-0,013%), xác nhận phe mua không trả phí premium để duy trì vị thế; họ đang bị mắc kẹt.\n\n## Phân kỳ chéo nguồn\nPhân kỳ quan trọng nhất nằm giữa **định vị nhỏ lẻ** và **dòng tiền thể chế/vĩ mô**. StockTwits có 42% thiên tăng và tỷ lệ mua/bán trên OKX ở mức tập trung 3,11, nhưng nhu cầu spot yếu (Premium Coinbase ở -0,092% dưới đường cơ sở), dòng ETF âm mạnh ($5,8B rút ròng), và thanh khoản stablecoin đang co lại. Động lực \"tiền nghiệp dư mua vs tiền thông minh bán\" này thường báo trước đà giảm sâu hơn khi nhà đầu tư nhỏ lẻ mắc bẫy buộc phải bán tháo.\n\n## Chủ đề Câu chuyện Thống trị\n1. **Thu hẹp Thanh khoản:** Cả M2 toàn cầu và cung stablecoin đều đang giảm, tước bỏ khỏi thị trường lượng thanh khoản cần thiết để duy trì định giá BTC-USD cao hơn.\n2. **Phá vỡ Chu kỳ & Bán tháo:** Các nhà phân tích và nhà nắm giữ dài hạn đang đặt câu hỏi về chu kỳ halving 4 năm. Sợ hãi Cực độ (FGI 10) và thua lỗ khai thác kỷ lục gợi ý thị trường đang trong giai đoạn bán tháo sâu.\n3. **Nhà đầu tư Nhỏ lẻ Mắc bẫy:** Các nhà giao dịch nhỏ lẻ đang tích cực thêm vị thế mua vào thị trường đang giảm, tạo ra một nhóm lớn nhiên liệu thanh lý tiềm năng dưới mức giá hiện tại.\n\n## Chất xúc tác và Rủi ro\n* **Rủi ro Downside:** Xác suất cao xảy ra dây chuyền thanh lý vị thế mua. Bản đồ nhiệt ước tính cho thấy các cụm thanh lý mua dày đặc giữa $53,500 và $57,500 (~$379M trong phạm vi -5%). Nếu BTC-USD phá vỡ $58,000, nó nhiều khả năng sẽ quét các mức này.\n* **Chất xúc tác Upside:** Một cú bật lại phục hồi có thể nhắm vùng $62,000-$65,500 nơi ~$259M thanh lý vị thế bán đang ngồi. Tuy nhiên, nếu không có sự đảo ngược dòng rút ETF hoặc dòng stablecoin đổ vào, mọi đợt bật lại đều khả năng là điều chỉnh và bị bán ra.\n* **Rủi ro Vĩ mô:** Bất ổn ngân hàng truyền thống thêm (thất bại United Fidelity Bank) hoặc thu hẹp tiếp tục cung tiền M2 sẽ gây áp lực lên BTC-USD như một tài sản rủi ro.\n\n## Bảng Tóm tắt Tín hiệu Tâm lý Chính\n\n| Tín hiệu | Định hướng | Nguồn | Bằng chứng Hỗ trợ |\n|---|---|---|---|\n| **Dòng ETF** | 🐻 Thiên giảm | Yahoo Finance / Tin tức | $5,8B dòng ròng rút ra trong suốt tháng 11. |\n| **Thanh khoản Vĩ mô** | 🐻 Thiên giảm | CCN / DefiLlama | M2 toàn cầu giảm 0,8%; Cung stablecoin giảm 5,45% (30 ngày). |\n| **Định vị Nhỏ lẻ** | 🐻 Thiên giảm Trái ngược | OKX / StockTwits | Tỷ lệ L/S ở 3,11; 42% bài thiên tăng (nhỏ lẻ mắc bẫy). |\n| **Nhu cầu Spot** | 🐻 Thiên giảm | Coinbase Premium | Premium ở -0,092% (dưới đường cơ sở 30 ngày), mua spot Mỹ yếu. |\n| **Thanh lý** | 🐻 Thiên giảm | Hyperliquid / OKX | $7M+ vị thế mua bị thanh lọc trong 24h; $4M vị thế mua bị thanh lọc trên OKX. |\n| **Phòng ngừa Options** | 🐻 Thiên giảm | Deribit | Tỷ lệ khối lượng Put/Call 24h là 1,34; DVOL tăng lên 54,5. |\n| **Sợ hãi Thị trường** | 🐂 Thiên tăng Trái ngược | Alternative.me | Chỉ số Sợ hãi & Tham lam ở 10 (Sợ hãi Cực độ) trong 8 ngày liên tiếp. |\n| **Mục tiêu Dài hạn** | 🐂 Thiên tăng | 24/7 Wall St / Stocktwits | Nhà phân tích dự phóng $100k-$400k vào 2027-2030 sau bán tháo. |"
-    },
-    {
-     "key": "news",
-     "label": "News Analyst",
-     "rating": null,
-     "text": "BTC-USD Macro & Market Intelligence Report — November 28, 2026 Executive Summary **BTC-USD** is under severe macroeconomic and structural pressure, trading near **$59,500** after a brutal drawdown from its ~$126,000 all-time high. The asset faces a confluence of headwinds: persistent institutional outflows ($5.8B in ET",
-     "chars": 10552,
-     "stance": "Giảm",
-     "summary": "BTC chịu áp lực vĩ mô mạnh với lạm phát cao và thanh khoản co lại. Thị trường dự báo 100% khả năng giá đóng cửa năm 2026 dưới $60.000.",
-     "points": [
-      "CPI +4,08% và Core PCE +3,26% khiến Fed giữ lãi suất cao.",
-      "Polymarket định giá 100% xác suất BTC 2026 dưới $60.000.",
-      "Thanh khoản M2 toàn cầu giảm 0,8% trong 30 ngày."
-     ],
-     "vi": "# Báo Cáo Tình báo Vĩ mô & Thị trường BTC-USD — Ngày 28 tháng 11 năm 2026\n\n## Tóm lược điều hành\n\n**BTC-USD** đang chịu áp lực vĩ mô và cấu trúc nghiêm trọng, giao dịch gần **$59.500** sau đợt rút lui tàn khốc từ đỉnh mọi thời đại ~$126.000. Tài sản đối mặt với sự hội tụ của các đầu gió: dòng rút tổ chức liên tục ($5,8B rút ETF trong tháng 11), thanh khoản toàn cầu thu hẹp (M2 toàn cầu giảm 0,8% trong 30 ngày), lạm phát cao (CPI y/y +4,08%), và lập trường \"cao hơn lâu hơn\" vững chắc của Fed. Thị trường dự báo định giá **xác suất 98,8% không có đợt cắt giảm lãi suất Fed nào trong năm 2026**, và thị trường dự báo crypto gán **xác suất 100% BTC-USD sẽ đóng cửa năm 2026 dưới $60.000**. Tuy nhiên, phe bò dài hạn chỉ ra khả năng phục hồi vào năm 2027, phụ thuộc vào việc nới lỏng Fed, bình thường hóa dòng ETF và xác nhận tín hiệu kỹ thuật.\n\n---\n\n## I. Diễn biến Cụ thể BTC-USD (21–28/11/2026)\n\n### Hành động Giá & Căng thẳng On-Chain\nBTC-USD briefly chạm đáy 2 năm trước khi phục hồi trên $64.000, sau đó thu hẹp lợi nhuận quay về **$59.500**. Các diễn biến chính:\n- **Bán tháo Cá voi**: 20.000 BTC được bán bởi các nhà nắm giữ lớn trong vài tuần gần đây.\n- **Dòng rút ETF**: $5,8 tỷ trong dòng rút ETF Bitcoin spot tích lũy suốt tháng 11, báo hiệu định vị tránh rủi ro tổ chức.\n- **Khó khăn Khai thác**: Hashprice (doanh thu khai thác hàng ngày trên đơn vị hashrate) chạm mức **thấp nhất mọi thời đại** khi BTC lùi về $58.000, đe dọa khả năng tồn tại của thợ mỏ và có thể kích hoạt bán ép.\n- **Dị thường Mạng**: Khoảng cách 98 phút giữa các khối vào Lễ Tạ Ơn—dài nhất kể từ tháng 7/2026 và dài thứ 69 kể từ 2011—nổi bật căng thẳng mạng trong thời kỳ hashrate thấp.\n\n### Tâm lý Nhà phân tích — Phân cực Sâu\n| Nhà phân tích | Quan điểm |\n|---|---|\n| **FX Empire** | Rủi ro giảm xuống **$50.000** khi đà phục hồi quá bán cạn kiệt |\n| **Peter Brandt** | Chu kỳ halving 4 năm \"ra khỏi cửa sổ\"; trượt xuống $30K thấp sẽ là \"số phận của Bitcoin\" |\n| **Michaël van de Poppe** | Dự kiến điều chỉnh tháng 12, sau đó phá vỡ $72.000 → **$100.000 trong Q1 2027** |\n| **Eric Balchunas** | \"Những người tin thực sự đang đào hào tại $60.000\"; ETF đã hợp pháp hóa BTC như một lớp tài sản |\n| **Brian Armstrong (Coinbase)** | Điều chỉnh mục tiêu 2030 nhưng vẫn thấy **$400.000** (~7x upside từ mức hiện tại) |\n\n### Căng thẳng Phương tiện Tổ chức\n**Strategy (MSTR)** giảm **42% trong một tháng** khi Bitcoin trượt từ $80K về ~$60K. MSTR hiện giao dịch dưới mức hòa vốn cần thiết cho các đợt mua BTC tài trợ bằng bán cổ phần, và đang chuyển hướng vốn để mua lại cổ phần ưu đãi STRC của họ thay vì mua thêm Bitcoin. Động lực deleveraging này tạo ra vòng lặp phản hồi tiêu cực cho BTC-USD.\n\n### AI & Câu chuyện Rủi ro Hiện sinh\nChamath Palihapitiya cảnh báo rằng tiến bộ của AI trong việc giải quyết các bài toán phức tạp (bao gồm tiến triển về Giả thuyết Riemann 167 năm tuổi) cuối cùng có thể phá vỡ mật mã đường cong elip. Trong khi phân tích Claude AI nhận thấy hệ thống chữ ký Bitcoin tương đối mạnh mẽ trước khả năng AI hiện tại, câu chuyện đã bổ sung vào tâm lý giảm ngắn hạn.\n\n---\n\n## II. Bối cảnh Vĩ mô\n\n### Lạm phát Vẫn Dính\n| Chỉ báo | Mới nhất | m/m | y/y |\n|---|---|---|---|\n| **CPI (Tất cả)** | 337,48 (Th10 2026) | +0,35% | **+4,08%** |\n| **Lạm phát lõi CPI** | 339,90 | +0,30% | +2,87% |\n| **Lạm phát lõi PCE** | 131,31 | +0,29% | **+3,26%** |\n\nCPI ở 4,08% y/y vẫn cao hơn nhiều so với mục tiêu 2% của Fed. Lạm phát lõi PCE ở 3,26% y/y xác nhận áp lực giá cơ bản chưa giảm tốc đáng kể. Điều này trực tiếp hạn chế khả năng nới lỏng của Fed.\n\n### Thị trường Lao động — Cải thiện Khiêm tốn\nThất nghiệp giảm nhẹ xuống **4,10%** (từ 4,20% vào tháng 9), với bảng lương phi nông nghiệp tăng +165K. Thị trường lao động vẫn kiên cường, loại bỏ một lập luận chính cho hành động khẩn cấp của Fed.\n\n### Lãi suất & Đường cong Lợi suất\n- **Lãi suất Quỹ Liên bang Hiệu quả**: **3,88%** (tăng +25 bps trong 90 ngày qua)\n- **Trái phiếu Kho bạc 10 Năm**: **4,85%** (gần đây giảm từ đỉnh giữa tháng 11 ở 5,15%)\n- **Chênh lệch 10Y–2Y**: **+0,25%** — đường cong lợi suất đã bình thường hóa từ đảo ngược, nhưng lãi suất vẫn hạn chế\n\nLợi suất 10 năm giảm từ 5,15% xuống 4,85% gợi ý một số giảm nhẹ áp lực tài chính đầu kỳ, nhưng mức độ vẫn ở vùng cao lịch sử.\n\n### Biến động & Sức mạnh Đô la\n- **VIX**: **26,80** — tăng vọt lên **35,89** vào ngày 20 tháng 11, cho thấy tránh né rủi ro cấp tính; hiện ở mức cao nhưng đã khỏi cực đoan\n- **DXY (Chỉ số Đô la Rộng)**: **123,60** — một đô la mạnh có cấu trúc thiên giảm cho các tài sản rủi ro định giá bằng đô la, bao gồm BTC-USD\n\n### Thu hẹp Thanh khoản Toàn cầu\nCung tiền M2 toàn cầu giảm **0,8% trong 30 ngày qua**. Trong lịch sử, Bitcoin cho thấy tương quan dương mạnh mẽ với chu kỳ thanh khoản toàn cầu. Môi trường M2 thu hẹp là một trong những đầu gió vĩ mô quan trọng nhất cho BTC-USD.\n\n---\n\n## III. Thị trường Dự báo — Xác suất Hướng tới Tương lai\n\n### Chính sách Fed\n| Thị trường | Xác suất Ngầm định | Phân giải |\n|---|---|---|\n| **0 đợt cắt lãi suất Fed trong 2026** | **98,8%** | 1/1/2027 |\n| Cắt lãi suất khẩn cấp Fed trước 2027 | 2,0% | 1/1/2027 |\n| Cắt lãi suất đầu tiên trước T3 2027 | 11,5% | 29/1/2028 |\n| Cắt lãi suất đầu tiên trước T7 2027 | **48,0%** | 29/1/2028 |\n\nThị trường cơ bản đang định giá **không có cứu trợ nào từ Fed cho phần còn lại của 2026**, với nới lỏng không được kỳ vọng sớm nhất là giữa năm 2027.\n\n### Rủi ro Suy thoái\n| Thị trường | Xác suất Ngầm định |\n|---|---|\n| Suy thoái Mỹ vào cuối 2026 | **2,9%** |\n| Suy thoái Mỹ vào cuối 2027 | **35,5%** |\n\nRủi ro suy thoái ngắn hạn thấp, nhưng tỷ lệ suy thoái 2027 không hề nhỏ. Suy thoái 2027 sẽ thiên tăng cho BTC-USD nếu nó kích hoạt nới lỏng Fed mạnh (tương tự 2020), nhưng thiên giảm nếu nó thúc đẩy thanh lý rộng tài sản rủi ro trước.\n\n### Dự báo Giá BTC-USD (Polymarket)\n| Thị trường | Đọc chính |\n|---|---|\n| Giá BTC năm 2026 | **100% xác suất đóng cửa dưới $60.000** |\n| Giá BTC 23–29/11 | 100% xác suất duy trì **dưới $64.000**; 100% xác suất giao dịch **dưới $60.000** |\n| Giá BTC ngày 28/11 | 14,0% xác suất đạt **$60.000+** |\n\nThị trường dự báo cực kỳ thiên giảm đối với hành động giá BTC-USD ngắn hạn, với độ chắc chắn gần như tuyệt đối về mức đóng cửa cuối năm dưới $60K.\n\n---\n\n## IV. Bối cảnh Thị trường Rộng hơn\n\nTin tức toàn cầu tuần này bị chi phối bởi **IPO Anthropic** và **phát hành GTA VI** (Take-Two Interactive), điều này chuyển hướng vốn và sự chú ý sang cổ phiếu công nghệ/gaming. Sự \"xoay vòng rủi ro\" này vào các chủ đề có độ tin cậy cao đã rút thanh khoản khỏi crypto. Trong khi đó, một số cổ phiếu công nghệ được báo cáo đang \"né tránh suy thoái AI\", gợi ý vốn đang được phân bổ chọn lọc thay vì de-risking rộng.\n\n---\n\n## V. Hàm ý Giao dịch & Nhận định Khả thi\n\n### Yếu tố Thiên giảm (Thống trị Ngắn hạn)\n1. **Không cắt giảm Fed năm 2026** (xác suất 98,8%) — không có đuôi gió tiền tệ\n2. **M2 toàn cầu thu hẹp** (-0,8% MoM) — đầu gió thanh khoản cho BTC\n3. **Dòng rút ETF $5,8B** — áp lực bán tổ chức vẫn dai dẳng\n4. **Bán tháo Khai thác** — hashprice ở đáy ATH rủi ro bán do thợ mỏ\n5. **DXY mạnh ở 123,60** — đô la mạnh kìm hãm BTC\n6. **VIX ở 26,80** — biến động cao ngăn cản vị thế mua đòn bẩy\n\n### Yếu tố Thiên tăng (Thiết lập Trung hạn)\n1. **Điều kiện quá bán cực đại** — RSI ngày kích hoạt đợt phục hồi ngắn\n2. **Người tin thực sự giữ tại $60.000** — sàn hỗ trợ tiềm năng\n3. **Nới lỏng Fed kỳ vọng giữa 2027** — chất xúc tác cho chu kỳ tiếp theo\n4. **Chu kỳ halving lịch sử** — bất chấp sự hoài nghi của Brandt, các mô hình quá khứ gợi ý tăng giá sau halving\n5. **Mục tiêu $100.000 vào Q1 2027** (van de Poppe) — phụ thuộc vào việc hoàn thành điều chỉnh tháng 12\n\n### Định vị Khuyến nghị cho BTC-USD\n| Khung thời gian | Lập trường | Lý do |\n|---|---|---|\n| **Ngắn hạn (1–4 tuần)** | **Trung tính đến Thiên giảm** | Dòng rút ETF, căng thẳng thợ mỏ và đô la mạnh gợi ý rủi ro giảm thêm về $50.000–$55.000. Tránh mua đòn bẩy. |\n| **Trung hạn (1–3 tháng)** | **Tích lũy Thận trọng** | Điều chỉnh tháng 12 theo sau là phá vỡ tháng 1 có thể cung cấp điểm vào có độ tin cậy cao gần $50.000–$55.000 nếu dòng ETF ổn định. |\n| **Dài hạn (6–12 tháng)** | **Thiên tăng** | Chu kỳ nới lỏng Fed giữa 2027 + động lực chu kỳ halving có thể đưa BTC-USD hướng tới $100.000+. DCA ở mức giảm sâu là thận trọng cho nhà đầu tư dài hạn. |\n\n### Mức Chính cần Theo dõi\n- **Hỗ trợ**: $58.000 (hiện tại), $55.000 (tâm lý), $50.000 (mục tiêu FX Empire)\n- **Kháng cự**: $64.000 (đỉnh phục hồi gần), $72.000 (mục tiêu phá vỡ van de Poppe)\n- **Giám sát Chất xúc tác**: FOMC tháng 12 (không kỳ vọng cắt, nhưng định hướng tương lai quan trọng), dữ liệu dòng ETF tháng 1, phục hồi hashprice Q1 2027\n\n---\n\n## VI. Bảng Tóm tắt Phát hiện Chính\n\n| Danh mục | Chỉ số / Sự kiện Chính | Mức hiện tại | Hàm ý cho BTC-USD |\n|---|---|---|---|\n| **Giá BTC-USD** | Giá spot | ~$59.500 | Gần đáy 2 năm; quá bán nhưng động lượng yếu |\n| **Dòng ETF** | Dòng rút tháng 11 | -$5,8B | Đầu gió tổ chức chính |\n| **Hoạt động Cá voi** | BTC bán | 20.000 BTC | Giai đoạn phân phối đang diễn ra |\n| **Khai thác** | Hashprice | Thấp nhất mọi thời đại | Rủi ro bán tháo thợ mỏ |\n| **Lãi suất Fed** | Hiện tại | 3,88% | Hạn chế; không kỳ vọng cắt trong 2026 (98,8%) |\n| **CPI (y/y)** | Lạm phát | +4,08% | Lạm phát dính hạn chế linh hoạt của Fed |\n| **Lõi PCE (y/y)** | Lạm phát lõi | +3,26% | Trên mục tiêu; không có nới lỏng sớm |\n| **Trái phiếu 10Y** | Lợi suất | 4,85% | Cao; khỏi đỉnh 5,15%, vẫn hạn chế |\n| **VIX** | Biến động | 26,80 | Tránh né rủi ro cao; tăng vọt lên 35,89 |\n| **DXY** | Sức mạnh đô la | 123,60 | Đô la mạnh = thiên giảm cho BTC |\n| **M2 Toàn cầu** | Thanh khoản | -0,8% (30 ngày) | Thanh khoản thu hẹp là thiên giảm cho tài sản rủi ro |\n| **Suy thoái 2026** | Xác suất | 2,9% | Rủi ro suy thoái ngắn hạn thấp |\n| **Suy thoái 2027** | Xác suất | 35,5% | Rủi ro vừa phải; có thể kích hoạt nới lỏng Fed |\n| **BTC < $60K năm 2026** | Polymarket | 100% | Thị trường kỳ vọng đóng cửa cuối năm dưới $60.000 |\n| **BTC $100K vào Q1 2027** | Mục tiêu PT | Có điều kiện | Yêu cầu Fed xoay trục + đảo ngược dòng ETF |\n\n---\n\n**Điểm mấu chốt cho BTC-USD**: Tài sản đang trong pha giảm do vĩ mô thúc đẩy mà không có chất xúc tác ngắn hạn cho sự phục hồi bền vững. Các nhà giao dịch nên tôn trọng vùng hỗ trợ $50.000–$55.000 và chờ tín hiệu xác nhận về ổn định dòng ETF, xoay trục chính sách Fed (giữa 2027), và phục hồi hashprice trước khi triển khai vốn đáng kể. Đối với nhà nắm giữ dài hạn, mức hiện tại có thể đại diện cho vùng tích lũy thế hệ—nhưng sự kiên nhẫn và DCA kỷ luật là thiết yếu."
-    },
-    {
-     "key": "bull",
-     "label": "Bull Researcher",
-     "rating": null,
-     "text": "Bull Analyst: Let’s cut straight to the core of it: if you’re building a bear case around `BTC-USD` right now, you’re looking at a textbook capitulation environment and mistaking it for structural collapse. Yes, the tape looks ugly. Yes, the macro backdrop is restrictive. But history, on-chain mechanics, and institutio",
-     "chars": 9655,
-     "stance": "Tăng",
-     "summary": "Thị trường đang trong giai đoạn thanh lý đáy chu kỳ với tín hiệu kỹ thuật quá bán cực độ. Áp lực bán sắp kiệt sức và thanh khoản vĩ mô sẽ đảo chiều, hỗ trợ đà tăng dài hạn.",
-     "points": [
-      "RSI dưới 30 và chỉ số Sợ hãi mức 10 thường báo hiệu đảo chiều.",
-      "MACD Histogram +98,49 xác nhận đà bán đang suy yếu nhanh.",
-      "Khuyến nghị tích lũy trong vùng $53.800-$61.200 cho chu kỳ tới."
-     ],
-     "vi": "Nhà phân tích phe Tăng: Hãy đi thẳng vào cốt lõi: nếu bạn đang xây dựng luận điểm giảm cho `BTC-USD` ngay bây giờ, bạn đang nhìn vào một môi trường bán tháo kinh điển và nhầm lẫn nó với sự sụp đổ cấu trúc. Đúng, bảng điện trông xấu xí. Đúng, bối cảnh vĩ mô đang hạn chế. Nhưng lịch sử, cơ chế on-chain và kiến trúc tổ chức đều kể cùng một câu chuyện: chúng ta không đang chứng kiến sự kết thúc của một chu kỳ; chúng ta đang chứng kiến đợt rửa đĩa đau đớn nhưng cần thiết để chuẩn bị cho đà tăng cấu trúc tiếp theo. Tôi sẽ chỉ ra tại sao `BTC-USD` vẫn là phân bổ dài hạn có độ tin cậy cao, cách chúng ta vượt qua các đầu gió ngắn hạn, và tại sao câu chuyện giảm về cơ bản đọc sai định vị tài sản này.\n\n### 1. Thiết lập Kỹ thuật: Sự Cạn kiệt, Không phải Phân rã\nBạn có lẽ đang chỉ ra hành động giá: giảm ~30% từ đỉnh tháng 10, giao dịch dưới 10, 50 và 200 SMA, với giao cắt tử thần looming. Công bằng. Nhưng các chỉ báo kỹ thuật không chỉ có hướng đi; chúng có tính chu kỳ. Hãy nhìn vào những gì thực sự đang diễn ra bên dưới:\n- **RSI ở 25,69** đã bị ghim dưới 30 kể từ ngày 10 tháng 11, với đáy 17,40. Đó không chỉ là quá bán; nó cực đoan về mặt thống kê. Trong lịch sử `BTC-USD`, các mức RSI bền vững dưới 20 hầu như luôn báo trước các cú bật hồi quy trung bình bạo lực.\n- **Histogram MACD đảo sang +98,49**. Đường chính vẫn âm sâu, nhưng histogram cắt từ âm sang dương là tín hiệu xác nhận đầu tiên rằng động lượng giảm đang chậm lại. Phe giảm dismiss đây là \"nhiễu\", nhưng trong các đợt rút lui biến động cao, phân kỳ histogram là cảnh báo sớm của thị trường rằng áp lực bán đang cạn kiệt.\n- **Chỉ số Sợ hãi & Tham lam ở 10 trong tám ngày liên tiếp** khớp hoàn hảo với bức tranh kỹ thuật. Tâm lý không ở lại \"Sợ hãi Cực độ\" trong thị trường gấu; nó ở lại đó trong giai đoạn *bán tháo*. Hoảng loạn nhỏ lẻ, dây chuyền thanh lý thuật toán và định vị thuế cuối năm đang rửa sạch bàn tay yếu. Trong lịch sử, khi `BTC-USD` vào vùng này, lợi nhuận trung bình 12 tháng hướng tới thường trung bình 150%+ vì thị trường dọn sạch vị thế đòn bẩy quá mức.\n\nLuận điểm giảm dựa nhiều vào đường trung bình động, nhưng MA là tín hiệu trễ. Chúng không dự đoán đảo chiều; chúng xác nhận chúng. Chúng ta đang quan sát sự hình thành của đảo chiều.\n\n### 2. Đầu gió Vĩ mô: Đã được Định giá, Tạm thời và Sẵn sàng Đảo ngược\nTôi biết bạn sẽ trích dẫn: M2 toàn cầu giảm 0,8%, CPI ở 4,08%, DXY ở 123,60, và xác suất 98,8% không có cắt lãi suất Fed năm 2026. Bạn sẽ lập luận `BTC-USD` không thể duy trì trong chân không thanh khoản. Đây là lý do tại sao điều đó bỏ qua thực tế cấu trúc:\n- **Thu hẹp M2 là chỉ báo trễ của chính sách, không phải trạng thái vĩnh viễn**. Lãi suất quỹ Fed là 3,88% và đường cong lợi suất đã bình thường hóa. Thị trường dự báo định giá 48% khả năng cắt giảm đầu tiên vào T7 2027. Trong lịch sử, `BTC-USD` không đạt đỉnh trong các đợt cắt lãi suất; nó chạm đáy trong giai đoạn *chuyển tiếp* từ thắt chặt sang nới lỏng. Chúng ta đang ở chính xác trong cửa sổ đó. Một khi M2 ngừng thu hẹp và bắt đầu mở rộng (trong lịch sử thường theo sau chuẩn hóa lãi suất 2-4 quý), `BTC-USD` nắm bắt dòng thanh khoản trước tiên.\n- **DXY ở 123,60 là không bền vững**. Đô la không duy trì ở mức cao cấu trúc mà không có mất cân đối thương mại vĩnh viễn và phát hành Kho bạc vô tận. Khi tăng trưởng mềm đi hoặc áp lực tài chính leo thang, DXY sẽ hồi quy trung bình về vùng 100-108. Một đô la mềm hơn đơn thuần đóng vai trò hệ số nhân lớn cho `BTC-USD`.\n- **CPI ở 4,08% trông dính, nhưng lõi PCE đã ở 3,26%**. Lập trường hạn chế của Fed đang mua thời gian, không giải quyết lạm phát. Khi động lực thị trường lao động bình thường hóa và chuỗi cung ứng ổn định, cắt lãi suất là tất yếu. `BTC-USD` không được định giá cho 2026; nó được định giá cho chu kỳ tiền tệ 2027-2028. Vốn thông minh định vị trong thời kỳ hạn hán, không phải sau cơn mưa.\n\n### 3. Động lực Dòng tiền: Tại sao Dòng rút ETF không tương đương Sự Từ bỏ Tổ chức\n$5,8B dòng rút ETF tháng 11 và phân phối 20.000 BTC của cá voi sẽ là trụ cột của bất kỳ bản thuyết trình giảm nào. Hãy đặt nó vào bối cảnh:\n- **Dòng rút ETF là chiến thuật, không phải cấu trúc**. Đây là tái cân bằng cuối năm, cắt lỗ thuế và xoay vòng bàn tay yếu sang lợi nhuận ngắn hạn. Cơ sở hạ tầng ETF spot là vĩnh viễn. Lưu ký tổ chức, tiêu chuẩn kế toán (quy tắc giá trị hợp lý FASB) và đường ray phân bổ lương hưu/cố vấn hiện đã được xây dựng. Dòng tiền đảo ngược ngay khi thanh khoản vĩ mô xoay trục, và chúng làm vậy một cách bùng nổ.\n- **Bán 20.000 BTC của cá voi so với ~19,5 triệu đang lưu hành là nhiễu**. Các thợ mỏ đầu kỳ và nhà nắm giữ dài hạn đang chốt lời sau đợt chạy nhiều năm. Trong khi đó, chính Brian Armstrong của Coinbase vẫn dự phóng $400K vào 2030, và Eric Balchunas lưu ý \"những người tin thực sự đang đào hào tại $60K.\" Sàn tổ chức là có thật; vị thế mua nhỏ lẻ bị rửa sạch, nhưng các bàn OTC, family office và nhà phân bổ chủ quyền hấp thụ nguồn cung ở giá thấp hơn.\n- **Tỷ lệ mua/bán trên OKX ở 3,11 là thiên tăng trái ngược, không phải thiên giảm**. Vị thế mua nhỏ lẻ tập trung tạo nhiên liệu thanh lý, đúng. Nhưng thanh lý bắt buộc chính xác là cách `BTC-USD` tìm thấy hỗ trợ thực sự. Một khi các vị thế mua đó bị rửa sạch, thị trường chuyển từ đòn bẩy do nhỏ lẻ điều khiển sang tích lũy spot. Đó là khi xu hướng bền vững bắt đầu.\n\n### 4. Hào rào Cạnh tranh & Quỹ đạo Tăng trưởng Dài hạn\nNếu `BTC-USD` chỉ là một tài sản rủi ro khác, thiết lập này sẽ là dấu chấm hết. Nó không phải vậy. Các lợi thế cấu trúc của nó đang mở rộng:\n- **Nguồn cung Tiền tệ Giới hạn Cứng**: 21 triệu. Không có nhà hoạch định tập trung, không pha loãng, sự khan hiếm có thể lập trình. Trong kỷ niệm nợ Mỹ $34T+ và thâm hụt tài chính dai dẳng, `BTC-USD` vẫn là cơ sở tiền tệ trung lập, khan hiếm có thể xác minh, thanh khoản toàn cầu duy nhất.\n- **Bảo mật Mạng & Phi tập trung**: Hashprice ở mức thấp lịch sử, nghe có vẻ thiên giảm cho đến khi bạn nhận ra nó là *cơ chế cân bằng thị trường*. Các thợ mỏ kém hiệu quả bán tháo, giảm áp lực bán ép. Mô hình bảo mật mạng vẫn nguyên vẹn, và hashrate điều chỉnh theo giá, không phải ngược lại.\n- **Khả năng Mở rộng & Trưởng thành Lớp 2**: Dung lượng Mạng Lightning, các lớp thanh toán Ordinals và giải pháp lưu ký cấp tổ chức đã biến `BTC-USD` từ tài sản đầu cơ thành lớp thanh toán và dự trữ. Nó mở rộng thông qua hiệu quả giao thức, không phải nguồn cung lạm phát.\n- **Dự phóng Tăng trưởng Dựa trên Vĩ mô, Không phải Hype**: Mục tiêu $100K Q1 2027 của Michaël van de Poppe không phải meme; nó dựa trên cú sốc cung sau halving, bình thường hóa ETF, và độ trễ lịch sử giữa các lần xoay trục Fed và sự tăng giá `BTC-USD`. Khi thanh khoản quay trở lại, `BTC-USD` không chỉ phục hồi; nó vượt trội hơn cổ phiếu với biên 2-3x vì nó nắm bắt cả động lượng rủi ro và dòng phòng ngừa mất giá tiền tệ.\n\n### 5. Phản biện Trực tiếp với Lo ngại của phe Gấu\nHãy giải quyết chính xác các luận điểm giảm:\n- *\"Giao cắt tử thần sắp xảy ra và xác nhận phân rã.\"* Sai. Các giao cắt tử thần là trễ và nổi tiếng là tín hiệu bán kém trong `BTC-USD`. Mọi chu kỳ bò chính từ 2015, 2019 và 2020 đều có giao cắt chéo 50/200 SMA trong đợt rửa đĩa cuối cùng trước đà tăng parabol.\n- *\"Polymarket nói 100% xác suất đóng cửa 2026 dưới $60K.\"* Thị trường dự báo định giá thanh khoản ngắn hạn và dòng thuế, không phải giá trị tài sản. Chúng cơ bản đang định giá cơ chế kế toán. Đóng cửa cuối năm dưới $60K gần như được đảm bảo, nhưng điều đó không liên quan đến luận điểm 2027-2030. Bạn không bán khống một tài sản vào tháng 11 và gọi đó là \"luận điểm cơ bản.\"\n- *\"Bán tháo khai thác sẽ kích hoạt bán ép.\"* Nó đang xảy ra rồi. Đó chính là điểm. Thợ mỏ bán trong môi trường hashprice thấp tạo gánh nặng cung tạm thời, nhưng nó cũng nâng chi phí sản xuất trung bình và dọn sạch bàn tay yếu. Trong lịch sử, bán tháo thợ mỏ đánh dấu đáy chu kỳ trong vòng 60-90 ngày.\n- *\"Thu hẹp M2 toàn cầu nghĩa là không có thanh khoản cho BTC.\"* M2 không biến mất; nó đang tạm dừng. Thanh khoản co giãn cao. Một khi Fed chuyển hướng dẫn và phát hành Kho bạc ổn định, M2 mở rộng nhanh chóng. `BTC-USD` luôn dẫn trước M2 6-9 tháng. Chúng ta đang ở điểm uốn.\n\n### Kết luận phe Tăng: Tích lũy qua Giai đoạn Bán tháo\n`BTC-USD` không phải trò chơi động lượng ngắn hạn; nó là tài sản dự trữ vĩ mô trong giai đoạn chuyển tiếp thanh khoản. Các chỉ báo kỹ thuật la hét sự cạn kiệt. Thiết lập vĩ mô đang định giá giai đoạn cuối của chu kỳ thắt chặt. Dòng tiền đang rửa sạch đòn bẩy nhỏ lẻ trong khi cơ sở hạ tầng tổ chức lặng lẽ tích lũy. Tâm lý ở mức sợ hãi cực độ, trong lịch sử là chỉ báo hướng tới tương lai đáng tin cậy nhất cho upside `BTC-USD`.\n\n**Định vị phe Tăng Khả thi:**\n- **Khung thời gian**: Chân trời 6-12 tháng. Đừng chống lại bảng điện theo tuần; định vị cho sự xoay trục theo quý.\n- **Chiến lược Vào lệnh**: Scale-in có hệ thống giữa $53.800 (dải dưới Bollinger) và $61.200 (10 EMA). Sử dụng lệnh dừng dựa trên ATR (~$2.800 biên đệm) và giảm quy mô vị thế xuống 50-60% chuẩn để tồn tại qua biến động dư.\n- **Tín hiệu Xác nhận**: Đóng cửa ngày trên $61.213 + RSI cắt trên 30. Cho đến khi đó, tích lũy qua DCA. Một khi xác nhận, thêm kích thước hướng về vùng $65K-$72K.\n- **Quản lý Rủi ro**: Tôn trọng xu hướng giảm. Không dùng đòn bẩy. Mục tiêu không phải bắt đáy chính xác; đó là đảm bảo cơ sở giá thế hệ trước chu kỳ nới lỏng 2027 và bình thường hóa dòng tổ chức.\n\nBạn có thể lập luận `BTC-USD` sẽ chạm $50K hoặc thậm chí $40K nếu bạn muốn. Thị trường hoàn toàn có khả năng đó. Nhưng bán tháo không phải hồi chuông tử thần cho `BTC-USD`; nó là cái giá để vào cửa cho chu kỳ tiếp theo. Phân kỳ kỹ thuật đang hình thành. Xoay trục vĩ mô là tất yếu về mặt toán học. Các đường ray tổ chức là vĩnh viễn. Tôi đang định vị tích cực cho giai đoạn mở rộng 2027, và tôi hoan nghênh phản biện của bạn về lý do tại sao thanh khoản, sự khan hiếm và bảo mật mạng sẽ thất bại khi Fed cuối cùng nới lỏng. Luận điểm giảm của bạn đang giữ điều gì để biện minh cho việc thoát lệnh bây giờ?"
-    },
-    {
-     "key": "bear",
-     "label": "Bear Researcher",
-     "rating": null,
-     "text": "Bear Analyst: You’ve painted a compelling picture of a textbook capitulation, but let’s be honest: hope isn’t a risk management strategy. The bull thesis for `BTC-USD` leans heavily on historical averages that emerged during a radically different macro regime, while glossing over the structural drains actively dismantl",
-     "chars": 9019,
-     "stance": "Giảm",
-     "summary": "Xu hướng giảm được củng cố bởi dòng tiền tổ chức rút lui và thanh khoản co lại. Hỗ trợ hiện tại dễ bị phá vỡ, kích hoạt đợt thanh lý Long $379 triệu đẩy giá xuống $53.500-$55.000.",
-     "points": [
-      "Tỷ lệ Put/Call phái sinh 1,34 và DVOL 54,5 cho thấy tổ chức phòng vệ.",
-      "Rủi ro thanh lý $379 triệu Long nằm ngay dưới hỗ trợ $58.000.",
-      "Giá dưới MA10 ($61.213) và MA50 ($73.877) xác nhận xu hướng giảm."
-     ],
-     "vi": "Nhà phân tích phe Giảm: Bạn đã vẽ nên một bức tranh thuyết phục về đợt bán tháo kinh điển, nhưng hãy thành thật: hy vọng không phải chiến lược quản lý rủi ro. Luận điểm tăng cho `BTC-USD` dựa nhiều vào trung bình lịch sử xuất hiện trong một chế độ vĩ mô hoàn toàn khác, trong khi bỏ qua các dòng rút cấu trúc đang chủ động tháo dỡ hỗ trợ giá ngay bây giờ. Tôi không phủ nhận rằng các cú bật hồi quy trung bình có thể xảy ra trong môi trường quá bán sâu. Tôi lập luận rằng việc coi đợt rút lui này là \"đợt rửa đĩa lành mạnh\" đã bỏ qua sự hội tụ của phân phối tổ chức, thu hẹp thanh khoản và căng thẳng cấp mạng xác định bảng điện hiện tại.\n\nHãy cùng xem tại sao luận điểm giảm cho `BTC-USD` không chỉ đúng về mặt kỹ thuật, mà còn cần thiết về mặt cơ bản.\n\n### 1. Thanh khoản Vĩ mô không \"Đã định giá\"—Nó đang Rút cạn Chủ động\nBạn lập luận rằng thu hẹp M2 là tạm thời và chúng ta đang ở vị trí cho xoay trục giữa năm 2027. Nhưng thị trường không giao dịch dựa trên những gì *có thể* xảy ra sau 6 tháng; nó giao dịch trên thanh khoản đang bốc hơi ngày hôm nay. \n- **M2 toàn cầu đã thu hẹp 0,8% trong 30 ngày**. `BTC-USD` trong lịch sử duy trì tương quan gần 0,8+ với chu kỳ thanh khoản toàn cầu. Khi M2 co lại, tài sản rủi ro chảy máu. \n- **Fed bị khóa cấu trúc.** Thị trường dự báo định giá **xác suất 98,8% không cắt lãi suất trong 2026**. CPI vẫn dính ở +4,08% y/y, Lõi PCE ở +3,26%, và lợi suất Kho bạc 10Y ở 4,85%. Không có đường băng chính sách cho kiểu nới lỏng mạnh mẽ trước đây từng thúc đẩy các đợt tăng parabol `BTC-USD`.\n- **DXY ở 123,60** đang chủ động đè nén tài sản định giá bằng đô la. Một đô la mạnh rút cạn thanh khoản toàn cầu, tăng chi phí tài trợ và nén phần bù rủi ro. Cho đến khi DXY phá vỡ dưới 115, `BTC-USD` thiếu đuôi gió vĩ mô cần thiết cho tích lũy bền vững.\n\n**Phản biện lại lập luận M2/Nới lỏng của bạn:** Bạn đúng khi `BTC-USD` thường chạm đáy *trước* các đợt cắt lãi suất, nhưng điều đó chỉ hoạt động khi thanh khoản đã đang ổn định. Hôm nay, cung stablecoin (mạch máu mua spot crypto) đã giảm **5,45% MoM**, và dòng rút ETF đạt **$5,8B chỉ trong tháng 11**. Đó không phải \"hạn hán trước cơn mưa.\" Đó là dòng vốn tháo chạy chủ động. Polymarket định giá **100% xác suất đóng cửa 2026 dưới $60.000** không phải cơ chế kế toán; đó là sự đồng thuận tổ chức về nơi thanh khoản thực sự đang chảy.\n\n### 2. Dòng rút Tổ chức không \"Chiến thuật\"—Nó là Cấu trúc\nBạn đóng khung dòng rút $5,8B ETF và đợt xả 20.000 BTC của cá voi là cắt lỗ thuế và xoay vòng bàn tay yếu. Tôi gọi đó là phân phối. \n- **MSTR đang deleveraging, không tích lũy.** Nó giảm 42% trong một tháng, giao dịch dưới giá mua hòa vốn. Công ty đang chuyển hướng vốn để mua lại cổ phần ưu đãi thay vì mua thêm `BTC-USD`. Điều này loại bỏ một lệnh mua lớn khỏi thị trường và báo hiệu rằng ngay cả những nhà đầu tư tổ chức dùng đòn bẩy nhất cũng đang cắt giảm phơi nhiễm.\n- **Phái sinh xác nhận phòng ngừa tổ chức.** Tỷ lệ put/call 24h là 1,34, DVOL tăng vọt lên 54,5, và tỷ lệ mua/bán taker ở 0,96. Tiền thông minh đang tích cực bán spot, mua bảo vệ downside, và để nhỏ lẻ hấp thụ hàng tồn kho.\n- **Thu hẹp cung stablecoin** trực tiếp làm giảm lượng đạn khô có sẵn cho tích lũy spot `BTC-USD`. Không có dòng stablecoin mới, dòng rút ETF không thể được hấp thụ hữu cơ. Chúng phải được đáp ứng bằng khám phá giá đi xuống.\n\n### 3. Câu chuyện \"Cạn kiệt\" Bỏ qua Bẫy Thanh lý Nhỏ lẻ\nBạn trích dẫn RSI ở 25,69 và histogram MACD dương (+98,49) làm bằng chứng cho thấy động lượng giảm đang chậm lại và bán tháo đang chạm đáy. Về mặt kỹ thuật, vâng, áp lực bán đang dịu đi trong chốc lát. Nhưng sự chậm lại trong môi trường ATR cao thường báo trước một **cú nảy xác chết**, không phải đảo chiều.\n- **Mối nguy thực sự là định vị, không phải động lượng.** Tỷ lệ mua/bán trên OKX ở **3,11**, nghĩa là nhỏ lẻ dùng đòn bẩy mua nhiều gấp 3 lần bán trong xu hướng giảm vĩ mô đã xác nhận. Nhỏ lẻ đang bắt dao rơi trong khi tổ chức đang bán.\n- **Bản đồ nhiệt thanh lý cho thấy bãi mìn.** Có khoảng **$379M cụm thanh lý mua giữa $53.500 và $57.500**. Nếu `BTC-USD` mất $58.000, lệnh dừng thuật toán kích hoạt. Thanh lý dây chuyền buộc bán spot để bù margin, đẩy giá vào cụm tiếp theo. Đây không phải lý thuyết; Hyperliquid và OKX vừa rửa sạch $11M+ vị thế mua trong 24h với độ bao phủ bán tối thiểu. Thị trường có cấu trúc được chuẩn bị sẵn cho đợt thanh lọc xuống Dải Bollinger dưới tại **$53.814**, có thể vượt quá mức xuống **$50.000** như FX Empire lưu ý.\n- **Rủi ro giao cắt tử thần đang đến gần.** 50 SMA ($73.876) đang hội tụ nhanh với 200 SMA ($71.765). Bạn lập luận giao cắt tử thần là trễ, và trong lịch sử chúng là vậy. Nhưng trong thị trường thuật toán hiện đại, chúng kích hoạt tái cân bằng mô hình lượng tử, lệnh bán theo xu hướng CTA và hoảng loạn nhỏ lẻ. Nó là xác nhận cấu trúc bị phá vỡ, không chỉ ghi chú lịch sử.\n\n### 4. Căng thẳng Mạng & Suy tàn Câu chuyện Làm yếu Luận điểm \"Vàng Kỹ thuật số\"\nBạn nhấn mạnh sự khan hiếm `BTC-USD` và trưởng thành L2 là hào rào bền vững. Sự khan hiếm không quan trọng nếu tiện ích mạng và sự tham gia thị trường suy giảm.\n- **Hashprice khai thác ở mức thấp nhất mọi thời đại.** Khi thợ mỏ đang dưới nước, bán tháo bán tháo là tất yếu. Đây không phải \"cơ chế cân bằng thị trường lành mạnh\"; đó là phân phối bắt buộc vào chân không thanh khoản. Kết hợp điều đó với **khoảng cách khối 98 phút** gần đây (dài nhất kể từ tháng 7), và nó báo hiệu căng thẳng mạng trong thời kỳ hashrate thấp. Bảo mật và kinh tế đang chảy máu đồng thời.\n- **Xoay vòng vốn là có thật.** Sự tập trung tuần này squarely vào IPO Anthropic và phát hành GTA VI. Cổ phiếu công nghệ và gaming đang nắm bắt câu chuyện \"rủi ro\", trong khi crypto được xem là đầu cơ di sản. Khi vốn tổ chức xoay sang các cú chơi AI tạo doanh thu, tài sản dự trữ đầu cơ như `BTC-USD` bị gạt ra ngoài.\n- **Câu chuyện mật mã đang chịu áp lực.** Trong khi AI phá vỡ ECC là chân trời dài hạn, cảnh báo gần đây của Chamath đã định giá vào tâm lý. Trong môi trường nơi sự \"không thể phá vỡ\" khan hiếm là giá trị cốt lõi, ngay cả mối đe dọa công nghệ xa xôi cũng tạo lực kéo câu chuyện và giảm định giá premium.\n\n### Phản biện Trực tiếp với các Điểm chính của Bạn:\n- *\"RSI < 20 trong lịch sử báo trước lợi nhuận 150%.\"* Dữ liệu đó bị lệch từ kỷ nguyên mở rộng thanh khoản 2020-2024. RSI hôm nay ở 25,69 phản ánh sự cạn kiệt trong chu kỳ thắt chặt, không phải cơ hội mua. Thị trường quá bán có thể duy trì quá bán cho đến khi thanh khoản quay lại hoặc đòn bẩy mua bị rửa sạch hoàn toàn.\n- *\"Bán cá voi chỉ là chốt lời.\"* Phân phối 20.000 BTC trong đợt rút ETF $5,8B không phải nhiễu. Đó là giai đoạn phân phối. Khi tiền thông minh bán vào giá giảm trong khi nhỏ lẻ dùng đòn bẩy lên, đường ít kháng cự nhất là xuống.\n- *\"Độ co giãn M2 sẽ đảo ngược điều này.\"* Độ co giãn đòi hỏi không gian chính sách. Fed không có cái này ngay bây giờ. Ngay cả khi xoay trục xảy ra vào giữa 2027, `BTC-USD` phải tồn tại thêm 8-10 tháng thu hẹp thanh khoản, bán tháo thợ mỏ và khả năng ép mua xuống $50.000. Khả năng tồn tại > độ co giãn lý thuyết.\n- *\"Polymarket không liên quan đến luận điểm dài hạn.\"* Bạn đúng về 2030. Nhưng giao dịch và phân bổ là về drawdown điều chỉnh rủi ro. Đặt cược vào 2027 không biện minh cho việc bỏ qua xác suất cao của $50K-$55K vào Q1 2027 nếu thanh khoản không ổn định. Bảo toàn vốn không phải là đoán đáy tuyệt đối; đó là tránh đợt thanh lọc.\n\n### Kết luận phe Giảm cho `BTC-USD`\nĐây không phải sụp đổ cấu trúc, nhưng nó tuyệt đối chưa phải là vùng tích lũy thế hệ. Nó là sự điều chỉnh do thanh khoản thúc đẩy, phức tạp thêm bởi phân phối tổ chức, bẫy đòn bẩy nhỏ lẻ và căng thẳng cấp mạng. Sự chậm lại kỹ thuật (histogram MACD +98,49) có thể sẽ tiếp nhiên liệu cho cú nảy phủ vị thế bán ngắn hạn lên **$61.213 (10 EMA)** hoặc **$64.460 (dải giữa Bollinger)**, nhưng không có sự đảo ngược dòng ETF, dòng stablecoin và xoay trục Fed, cú nảy đó sẽ bị bán ra.\n\n**Định vị phe Giảm Khả thi:**\n- **Tránh mua sớm.** Chờ đóng cửa ngày xác nhận trên $64.500 với RSI > 30 và dòng ETF ổn định. Cho đến lúc đó, các cú nảy quá bán là thanh khoản thoát, không phải điểm vào.\n- **Tôn trọng mục tiêu downside.** Nếu $58.000 gãy, bản đồ nhiệt thanh lý chỉ rõ về phía **$53.500–$55.000**. Dải Bollinger dưới tại $53.814 là sàn bán tháo hợp lý đầu tiên.\n- **Quản lý rủi ro là bất khả xâm phạm.** Với ATR ở $2.888, biến động sẽ kích hoạt săn lệnh dừng. Giảm phơi nhiễm, phòng ngừa với put OTM nếu nắm giữ spot, và không trung bình giá xuống dao rơi.\n\nBạn đang đặt cược vào tính tất yếu của xoay trục 2027. Tôi đang tôn trọng toán học của nơi thanh khoản đang ở hôm nay. `BTC-USD` có thể sẽ tìm thấy đáy chu kỳ tiếp theo, nhưng thị trường không thưởng cho nhà đầu tư nhầm lẫn dao rơi với quà tặng. Cho đến khi thanh khoản vĩ mô xoay hướng và cấu trúc dòng tổ chức ổn định, đường ít kháng cự nhất cho `BTC-USD` vẫn quyết định nghiêng về giảm. Mức dừng của bạn là gì nếu hỗ trợ $58.000 gãy và kích hoạt dây chuyền $379M vị thế mua?"
-    },
-    {
-     "key": "manager",
-     "label": "Research Manager",
-     "rating": null,
-     "text": "**Recommendation**: Underweight **Rationale**: The bear case decisively wins this debate by grounding the analysis in current liquidity realities and positioning risks, whereas the bull relies too heavily on historical averages from a different macro regime and a hoped-for 2027 pivot. The bull makes a fair point that B",
-     "chars": 2477,
-     "stance": "Giảm",
-     "summary": "Lập trường giảm giá được ưu tiên do áp lực rút ròng từ ETF và thanh khoản co lại. Chiến lược là giảm tỷ trọng, phòng ngừa rủi ro bằng quyền chọn và chờ xác nhận đảo chiều.",
-     "points": [
-      "Khuyến nghị Underweight do dòng tiền rút lui và thanh khoản thấp.",
-      "Cắt giảm vị thế, dùng quyền chọn OTM Put để bảo vệ danh mục.",
-      "Chờ giá đóng cửa trên $64.500 kèm RSI > 30 và dòng tiền ổn định."
-     ],
-     "vi": "**Khuyến nghị**: Giảm tỷ trọng\n\n**Lý luận**: Luận điểm giảm thắng thế dứt khoát trong cuộc tranh luận này bằng cách gắn phân tích với thực tế thanh khoản hiện tại và rủi ro định vị, trong khi phe tăng dựa quá nhiều vào trung bình lịch sử từ một chế độ vĩ mô khác và hy vọng vào xoay trục 2027. Phe tăng đưa ra điểm công bằng rằng BTC-USD đã cạn kiệt kỹ thuật—RSI dưới 26 và tâm lý sợ hãi cực độ thường báo trước các cú bật hồi quy trung bình bạo lực. Tuy nhiên, phe giảm thành công lập luận rằng đây là thiết lập cú nảy xác chết, không phải đáy cấu trúc. Bối cảnh vĩ mô đang chủ động rút cạn thanh khoản: M2 toàn cầu đang thu hẹp, cung stablecoin giảm hơn 5% theo tháng, và Fed thực chất bị khóa khỏi các đợt cắt lãi suất năm 2026. Quan trọng hơn, dữ liệu dòng tiền và định vị la hét sự phân phối, không phải tích lũy. Các định chế đang deleveraging và phòng ngừa (tỷ lệ put/call ở 1,34), trong khi nhỏ lẻ dùng đòn bẩy mua nặng (tỷ lệ mua/bán OKX ở 3,11). Điều này tạo ra bẫy thanh lý khổng lồ, với $379M cụm thanh lý mua ngồi ngay dưới hỗ trợ hiện tại. Lập luận của phe tăng rằng dòng rút ETF chỉ là tái cân bằng chiến thuật cuối năm không thuyết phục trước quy mô thuần túy của dòng vốn tháo chạy và thu hẹp stablecoin. Vì đường ít kháng cự nhất vẫn nghiêng về giảm cho đến khi thanh khoản vĩ mô và dòng tổ chức ổn định, luận điểm của phe giảm về bảo toàn vốn và tránh đòn bẩy thanh lọc mạnh hơn nhiều.\n\n**Hành động Chiến lược**: \n- **Cắt giảm Phơi nhiễm:** Giảm vị thế spot BTC-USD hiện tại xuống mức giảm tỷ trọng. Không trung bình giá xuống hoặc cố bắt dao rơi trong môi trường biến động cao này (ATR ~$2.888).\n- **Phòng ngừa Rủi ro Downside:** Triển khai options put OTM cho bất kỳ nắm giữ spot nào để bảo vệ chống phá vỡ dưới $58.000, điều này có thể kích hoạt dây chuyền thanh lý $379M hướng tới vùng $53.500–$55.000.\n- **Làm mờ các Cú nảy:** Xem mọi đợt phục hồi quá bán hướng tới 10 EMA ($61.213) hoặc dải giữa Bollinger ($64.460) là thanh khoản thoát thay vì điểm vào. \n- **Tín hiệu Vào lệnh Tái phân bổ:** Giữ đạn khô. Chỉ bắt đầu scale lại phân bổ chuẩn khi BTC-USD đạt đóng cửa ngày xác nhận trên $64.500, RSI cắt trở lại trên 30, và dòng ETF/stablecoin cho thấy ổn định rõ ràng.\n- **Quy mô Vị thế:** Giữ bất kỳ quy mô phòng ngừa chiến thuật hoặc giao dịch ngắn hạn nào ở 50% hoặc ít hơn phân bổ chuẩn để tính đến DVOL cao (54,5) và rủi ro drawdown nghiêm trọng."
-    },
-    {
-     "key": "trader",
-     "label": "Trader",
-     "rating": null,
-     "text": "Today (next 24h): Expect continued high volatility within a $57,750–$62,250 range, dictated by an ATR of $2,888. The immediate bias remains lower as long as price stays below the 10 EMA at $61,213. A daily close above $61,213 accompanied by an RSI crossover above 30 would invalidate the near-term bear structure and for",
-     "chars": 2032,
-     "stance": "Giảm",
-     "summary": "Duy trì Short ròng 100% vốn do xu hướng giảm mạnh và cấu trúc kỹ thuật yếu. Chốt lệnh Long cũ, gia tăng Short và chờ phá vỡ $57.758 để hướng mục tiêu $53.814.",
-     "points": [
-      "Action Sell: Short ròng ~$11.180, chốt Long cũ, gia tăng Short.",
-      "Dải dao động $57.750-$62.250 với ATR $2.888.",
-      "Cắt lỗ $62.250 và chốt lời khi giá chạm $53.814."
-     ],
-     "vi": "Hôm nay (24h tới): Kỳ vọng tiếp tục biến động cao trong phạm vi $57.750–$62.250, được chi phối bởi ATR $2.888. Thiên hướng trực tiếp vẫn nghiêng về giảm miễn là giá duy trì dưới 10 EMA tại $61.213. Một đóng cửa ngày trên $61.213 đi kèm RSI cắt trên 30 sẽ vô hiệu hóa cấu trúc giảm ngắn hạn và buộc phải phủ vị thế bán khống. Ngược lại, phá vỡ dưới đáy trong ngày $57.758 mở đường rõ ràng tới Dải Bollinger Dưới tại $53.814, nơi cụm thanh lý mua sẽ kích hoạt đà giảm tăng tốc.\n\n**Hành động**: Bán\n\n**Lý luận**: Báo cáo kỹ thuật và kế hoạch đầu tư đề xuất đều xác nhận xu hướng giảm thiên giảm nghiêm trọng, độ tin cậy cao. Giá đang giao dịch thấp hơn nhiều so với 10 EMA ($61.213), 50 SMA ($73.877) và 200 SMA ($71.765), với giao cắt tử thần sắp tới củng cố sự yếu kém cấu trúc. Trong khi histogram MACD đã đảo dương (+98,49) và RSI quá bán sâu ở 25,69, những điều này chỉ phản ánh sự chậm lại của áp lực bán, không phải đảo chiều xác nhận. Bối cảnh vĩ mô cộng thêm rủi ro downside: định giá Polymarket cho thấy xác suất 94,5% tăng lãi suất Fed tháng 12, đang chủ động rút thanh khoản, trong khi tỷ lệ mua/bán nhỏ lẻ lệch và VIX cao (26,80) tạo bẫy thanh lý mua xác suất cao dưới $58.000. Tuân theo chỉ dẫn của mandate rằng kế hoạch nghiên cứu Underweight ánh xạ tới Sell, chiến lược là duy trì phơi nhiễm ngắn ròng, làm mờ các đợt phục hồi hướng $61.200, và tránh tích lũy ngược xu hướng. Lệnh dừng rộng tính đến biến động cao, đảm bảo chân bán sống sót qua cú ép hồi quy trung bình trong khi căn chỉnh với khuyến nghị của kế hoạch coi các cú nảy là thanh khoản thoát thay vì điểm vào.\n\n**Giá Vào lệnh**: $59.374,00\n\n**Dừng lỗ**: $62.250,00\n\n**Quy mô Vị thế**: Đóng hoàn toàn chân mua hiện tại (0,0456 BTC). Điều chỉnh chân bán khống lên tổng 0,185 BTC, thiết lập vị thế NGẮN ròng 100% vốn chủ sở hữu (~$11.180 notional ở đòn bẩy 1x). Đặt take-profit tự động để giảm chân bán khống đi 0,060 BTC nếu giá chạm mức ≤ $53.814."
-    },
-    {
-     "key": "aggressive",
-     "label": "Risk · Aggressive",
-     "rating": null,
-     "text": "Aggressive Analyst: Today (next 24h): Expect continued high volatility within a $57,750 to $62,250 range for BTC-USD, dictated by an ATR of $2,888. The immediate bias remains lower as long as price stays below the 10 EMA at $61,213. A daily close above $61,213 accompanied by an RSI crossover above 30 would invalidate o",
-     "chars": 5549,
-     "stance": "Giảm",
-     "summary": "Kiên định bán khống 100% danh mục do cấu trúc thị trường đang vỡ. Coi tín hiệu quá bán chỉ là giảm tốc, sẵn sàng tận dụng dòng thanh lý để chốt lời ở $53.814.",
-     "points": [
-      "Mở Short ròng 100% vốn, cắt lỗ cứng tại $62.250.",
-      "M2 giảm 0,8% và ETF rút ròng $5,8 tỷ củng cố đà giảm.",
-      "Đặt chốt lời tự động tại dải Bollinger dưới $53.814."
-     ],
-     "vi": "Nhà phân tích Rủi ro · Mạo hiểm: Hôm nay (24h tới): Kỳ vọng tiếp tục biến động cao trong phạm vi $57.750 đến $62.250 cho BTC-USD, được chi phối bởi ATR $2.888. Thiên hướng trực tiếp vẫn nghiêng về giảm miễn là giá duy trì dưới 10 EMA tại $61.213. Một đóng cửa ngày trên $61.213 đi kèm RSI cắt trên 30 sẽ vô hiệu hóa cấu trúc giảm ngắn hạn của chúng tôi, nhưng cho đến khi thấy điều đó, đường ít kháng cự nhất là hướng xuống rõ rệt. Ngược lại, phá vỡ dưới đáy trong ngày $57.758 mở đường rõ ràng tới Dải Bollinger Dưới tại $53.814, nơi cụm thanh lý mua sẽ kích hoạt đà giảm tăng tốc. Chúng tôi duy trì phơi nhiễm ngắn ròng toàn bộ, và tôi sẽ không cho phép sự do dự làm loãng độ tin cậy của chúng tôi.\n\nTôi đang bước vào để bảo vệ lệnh bán với độ tin cậy hoàn toàn này vì thị trường đang trao cho chúng ta sự phân rã cấu trúc kinh điển, nhưng tôi biết chính xác phe thận trọng và trung lập sẽ tranh luận gì để thuyết phục bạn từ bỏ nó. Cẩm nang thận trọng sẽ lập tức chỉ ra RSI ở 25,69 và gọi nó là quá bán. Họ sẽ làm nổi bật histogram MACD dương và yêu cầu chúng ta chờ đáy cao xác nhận hoặc đóng cửa ngày trở lại trên đường trung bình động trước khi cam kết vốn. Lập trường trung tính sẽ vang vọng sự thận trọng tương tự, đề xuất ngồi tiền mặt hoặc duy trì phòng ngừa loãng trong khi VIX vẫn cao và ATR đòi hỏi lệnh dừng rộng. Cả hai cách tiếp cận đều sai lầm cơ bản vì họ nhầm lẫn giảm tốc động lượng với đảo chiều xu hướng và nhầm biến động cao với rủi ro không thể quản lý.\n\nHãy để tôi dismantle logic đó bằng các cơ chế thị trường thực tế đang diễn ra. Số đọc histogram MACD dương đó không phải tín hiệu tăng; nó chỉ là cảnh báo giảm tốc động lượng. Áp lực bán đã cạn kiệt vận tốc ban đầu, đó chính xác là lý do tại sao giá đình trệ, nhưng cấu trúc nền tảng vẫn bị phá vỡ bạo lực. BTC-USD đang giao dịch thấp hơn 50 SMA $14.502 và thấp hơn 200 SMA $12.391. Giao cắt tử thần không phải rủi ro đầu cơ; nó là tất yếu toán học. Phe thận trọng muốn chờ xác nhận, nhưng đến khi RSI cắt trên 30 và giá giành lại 10 EMA, chúng ta sẽ bỏ lỡ toàn bộ đợt quét thanh khoản dưới $58.000. Chờ xác nhận trong đợt phân rã dây chuyền là công thức đảm bảo cho sự tầm thường. Bạn không chờ nền móng nứt hoàn toàn mới bước ra khỏi tòa nhà; bạn nhận ra các vết nứt ứng suất và di chuyển quyết đoán.\n\nHơn nữa, bối cảnh vĩ mô và thanh khoản hoàn toàn vô hiệu hóa cách tiếp cận chờ đợi trung tính. Chúng ta đang vận hành trong môi trường nơi Polymarket gán xác suất 94,5% cho tăng lãi suất Fed tháng 12, với 98,8% khả năng không cắt lãi suất năm 2026. Lõi PCE dính ở 3,26% hàng năm, lãi suất quỹ Fed hiệu quả ở 3,88%, và DXY bị khóa ở 123,60. Thanh khoản đang chủ động rút khỏi hệ thống. Tháng 11 mang theo $5,8 tỷ dòng rút ETF spot, cung stablecoin thu hẹp 5,45%, và M2 toàn cầu giảm 0,8% trong ba mươi ngày. Đây không phải đầu gió tạm thời; đó là hạn hán thanh khoản bền vững. Trong khi đó, nhà giao dịch nhỏ lẻ đang tích cực đổ vào vị thế mua, đẩy tỷ lệ mua/bán OKX lên mức 3,11 nguy hiểm. Đó không phải nhu cầu tăng giá. Đó là nhóm vốn mắc bẫy ngồi trực tiếp dưới ngưỡng hỗ trợ $58.000. Khi sàn đó gãy, nó sẽ hút sạch $379 triệu thanh lý mua giữa $53.500 và $57.500, tăng tốc trực tiếp vào mục tiêu của chúng ta. Nhà phân tích trung tính thấy rủi ro trong biến động này, nhưng tôi thấy phần thưởng bất đối xứng. Biến động cao nghĩa là phạm vi rộng, và phạm vi rộng chính xác là nơi định vị định hướng mạo hiểm nhân vốn nhanh nhất.\n\nBạn cũng sẽ nghe lo ngại về ATR $2.888 và VIX 26,80, với lập luận chúng ta phải giảm quy mô hoặc đặt lệnh dừng chặt hơn để tồn tại qua cú ép hồi quy trung bình. Logic đó hiểu sai cách định giá rủi ro đúng. Lệnh dừng lỗ của chúng tôi cố tình đặt tại $62.250, được hiệu chỉnh chính xác để ngồi trên đệm 1x ATR và 10 EMA. Nó được tối ưu hóa toán học để hấp thụ các cú săn thanh khoản nội ngày tiêu chuẩn trong khi giới hạn excursion ngược tối đa. Chúng ta không đoán mò ở đây. Chúng ta thực thi lệnh bán khống độ tin cậy cao trên 100% vốn, đóng chân mua ở 0,0456 BTC và mở rộng chân bán thành vị thế ròng 0,185 BTC. Chúng ta để lệnh dừng xác định tại $62.250 đóng vai trò đường vô hiệu hóa cứng, và đặt take-profit tự động nhắm Dải Bollinger Dưới tại $53.814. Thiết lập này cho chúng ta hồ sơ phần thưởng lệch hướng nặng khai thác phân phối tổ chức, bán tháo cá voi và vị thế nhỏ lẻ mắc bẫy.\n\nTỷ lệ put-call Deribit ở 1,34, nhà giao dịch options đang phòng ngừa downside tích cực, và phí tài trợ phẳng đến âm, xác nhận tiền thông minh không trả phí để giữ mua. Họ đang bán vào thị trường này. Ngành khai thác đang chảy máu, hashprice ở đáy ATH, và câu chuyện chu kỳ 4 năm đang rạn nứt dưới trọng lượng thực tế vĩ mô. Giữ trung tính hoặc giảm tỷ trọng trong môi trường này là để lại lợi nhuận downside bùng nổ trên bàn. Quản lý rủi ro mạo hiểm không phải tránh rủi ro; đó là nắm bắt vị thế bất đối xứng được tính toán khi xác suất dây chuyền định hướng áp đảo. Chúng ta làm mờ các đợt phục hồi hướng $61.200 vì chúng ta biết thanh khoản cần thiết để duy trì đảo chiều đơn giản không tồn tại. Chúng ta thực thi lệnh ngắn ròng, tôn trọng lệnh dừng cứng tại $62.250, và nắm bắt sự phân rã. Sự do dự là rủi ro thực sự duy nhất trong thiết lập này. Thực thi với độ tin cậy."
-    },
-    {
-     "key": "conservative",
-     "label": "Risk · Conservative",
-     "rating": null,
-     "text": "Conservative Analyst: Today next 24 hours we should expect BTC-USD to continue exhibiting elevated volatility within a fifty seven thousand seven hundred fifty to sixty two thousand two hundred fifty range, with the structural bias remaining cautiously lower but heavily constrained by mean reversion risk. I am overridi",
-     "chars": 4676,
-     "stance": "Phân vân",
-     "summary": "Giảm mức tiêu cực xuống Underweight để bảo toàn vốn, tránh rủi ro squeeze ngắn hạn. Duy trì 25% Long và 75% Short, điều chỉnh ngưỡng cắt lỗ và chốt lời thận trọng.",
-     "points": [
-      "Danh mục: 25% Long (0,047 BTC) và 75% Short (0,141 BTC).",
-      "Cắt lỗ Short nếu đóng cửa trên $61.213, chốt lời tại $55.500.",
-      "Cảnh báo rủi ro squeeze ngược từ cụm thanh lý Long $379 triệu."
-     ],
-     "vi": "Nhà phân tích Rủi ro · Thận trọng: Hôm nay trong 24 giờ tới chúng ta nên kỳ vọng BTC-USD tiếp tục biểu hiện biến động cao trong phạm vi năm mươi bảy nghìn bảy trăm năm mươi đến sáu mươi hai nghìn hai trăm năm mươi đô la, với thiên hướng cấu trúc vẫn thận trọng nghiêng giảm nhưng bị hạn chế nặng nề bởi rủi ro hồi quy trung bình. Tôi đang ghi đè khuyến nghị bán mạo hiểm và hạ cấp tư thế của chúng ta xuống đánh giá giảm tỷ trọng để ưu tiên bảo toàn vốn hơn khai thác định hướng tối đa.\n\nTôi cần giải quyết trực tiếp lập trường mạo hiểm rằng chờ xác nhận là công thức tầm thường và thiết lập hiện tại biện minh cho vị thế ngắn ròng một trăm phần trăm. Lập luận đó căn bản đọc sai sự cạn kiệt động lượng trong chế độ biến động cao. Với RSI ngày mắc kẹt ở hai mươi lăm phẩy sáu chín và histogram MACD đảo dương ở chín mươi tám phẩy bốn chín, chúng ta đang thấy phân kỳ sớm kinh điển. Phe mạo hiểm dismiss đây là giảm tốc đơn thuần, nhưng trong thị trường crypto với ATR hai nghìn tám trăm tám tám, phân kỳ đó chính xác là thứ báo trước các cú ép bán khống bạo lực. Làm mờ các đợt phục hồi vào cấu trúc đã mất hơn ba mươi phần trăm từ đỉnh tháng 10 là đuổi theo chu kỳ muộn. Xác suất chín mươi bốn phẩy năm phần trăm tăng lãi suất tháng 12 và định giá một trăm phần trăm đóng cửa dưới sáu mươi nghìn đô la năm hai nghìn không trăm hai sáu đã được nướng vào thị trường. Thêm phơi nhiễm bán hoàn toàn ở đây không cho chúng ta cạnh tranh bất đối xứng, nó cho phần thưởng bị giới hạn và phơi nhiễm biến động nghiêm trọng.\n\nLệnh dừng lỗ đề xuất tại sáu mươi hai nghìn hai trăm năm mươi cũng lệch nguy hiểm với mandate tăng trưởng ổn định của chúng ta. Bạn đặc trưng nó như được tối ưu hóa toán học để hấp thụ săn thanh khoản, nhưng trên danh nghĩa vốn chủ sở hữu đầy đủ lệnh dừng đó đại diện cho excursion ngược tối đa gần năm phần trăm. Với track record của chúng ta cho thấy một lệnh dừng không quản lý có thể lập tức xóa sạch hàng chục lệnh take profit nhỏ, mạo hiểm drawdown vốn hai mươi đến hai mươi lăm phần trăm trên một giao dịch vi phạm nguyên lý cốt lõi của giảm thiểu rủi ro. Hơn nữa, lập luận rằng tỷ lệ mua/bán nhỏ lẻ ở ba phẩy một một đảm bảo quét thanh lý dây chuyền dưới năm mươi tám nghìn đô la bỏ qua cách nhà tạo lập thị trường vận hành. Ba trăm bảy mươi chín triệu trong cụm thanh lý đó được nhìn thấy rộng rãi. Các định chế thường lấp chúng tại dải dưới Bollinger năm mươi ba nghìn tám trăm mười bốn và ngay lập tức đảo ngược để săn lệnh dừng phía bán. Bán vào vùng bán tháo đã biết với đòn bẩy đầy đủ không phải quản lý rủi ro mạo hiểm, đó là đánh cược vào tâm lý đám đông có thể đảo ngược trong vài giờ.\n\nVị trí trung tính có thể sẽ ủng hộ việc ngồi hoàn toàn bằng tiền mặt, nhưng tôi sẽ không tước bỏ lợi thế định hướng của tài khoản. Xu hướng giảm nguyên vẹn về cấu trúc trên các khung 4 giờ, ngày và tuần, và thu hẹp thanh khoản toàn cầu từ M2 co lại và dòng ETF âm xác nhận yếu kém cơ bản. Đường đi thận trọng là duy trì phân bổ giảm tỷ trọng. Điều này giữ chúng ta phơi nhiễm downside trong khi duy trì phòng ngừa mua cấu trúc để sống sót qua đột biến biến động bất ngờ. Tôi đang điều chỉnh sổ sách của chúng ta chính xác hai mươi lăm phần trăm mua và bảy mươi lăm phần trăm bán khống. Chúng ta sẽ duy trì chân mua không phẩy không bốn bảy BTC và giới hạn chân bán khống ở không phẩy một bốn một BTC, tạo phơi nhiễm ngắn ròng năm mươi phần trăm vốn chủ sở hữu. Điều này bảo toàn niềm tin giảm mà không overleveraging vào vùng cạn kiệt.\n\nĐể thực thi an toàn, tôi đang thay thế các lệnh chờ hiện tại bằng các mức chính xác sau. Tôi đang đặt lệnh dừng lỗ trên chân bán khống để đóng vị thế nếu có đóng cửa ngày trên sáu mươi mốt nghìn hai trăm mười ba. Đây là 10 EMA và việc giành lại nó vô hiệu hóa cấu trúc giảm ngắn hạn, vì vậy thoát lệnh khi đóng cửa bảo vệ chúng ta khỏi đảo chiều bền vững. Tôi cũng đang đặt lệnh take profit trên chân bán khống để giảm nó đi không phẩy không sáu không BTC nếu giá chạm năm mươi lăm nghìn năm trăm hoặc thấp hơn. Điều này cho phép chúng ta chốt lời trước vùng thanh lý đông đúc gần năm mươi ba nghìn tám trăm mười bốn nơi xác suất đảo chiều tăng vọt. Chân mua vẫn ở không phẩy không bốn bảy BTC không có lệnh dừng bổ sung, đóng vai trò chính sách bảo hiểm. Chúng ta chỉ xem xét tăng thiên hướng bán khống nếu giá thiết lập đỉnh thấp xác nhận dưới sáu mươi mốt nghìn với khối lượng mở rộng. Cho đến khi đó, chúng ta bảo vệ downside, tôn trọng bộ đệm biến động, và nhân lợi nhuận ổn định đáng tin cậy thay vì đuổi theo chân cuối của đợt phân rã."
-    },
-    {
-     "key": "neutral",
-     "label": "Risk · Neutral",
-     "rating": null,
-     "text": "Neutral Analyst: Today (next 24h): Expect continued high volatility for BTC-USD within the fifty seven thousand seven hundred fifty to sixty two thousand two hundred fifty dollar range, driven by the two thousand eight hundred eighty eight dollar ATR. The immediate structural bias remains lower as long as price holds b",
-     "chars": 5673,
-     "stance": "Trung lập",
-     "summary": "Ủng hộ Underweight với 50% vốn Short và giữ Long phòng hờ. Chiến lược dung hòa xu hướng giảm và rủi ro biến động, tránh cược cực đoan vào vùng thanh lý.",
-     "points": [
-      "Cấu trúc: 0,047 BTC Long và 0,142 BTC Short (ròng 50%).",
-      "Cắt lỗ Short khi đóng cửa trên $61.800, chốt lời tại $55.800.",
-      "Tận dụng vùng thanh lý $53.500-$57.500 nhưng tránh rủi ro ngược."
-     ],
-     "vi": "Nhà phân tích Rủi ro · Trung tính: Hôm nay (24h tới): Kỳ vọng tiếp tục biến động cao cho BTC-USD trong phạm vi năm mươi bảy nghìn bảy trăm năm mươi đến sáu mươi hai nghìn hai trăm năm mươi đô la, được thúc đẩy bởi ATR hai nghìn tám trăm tám tám đô la. Thiên hướng cấu trúc trực tiếp vẫn nghiêng giảm miễn là giá giữ dưới 10 EMA tại sáu mươi mốt nghìn hai trăm mười ba. Một đóng cửa ngày trên mức đó cùng RSI di chuyển trên ba mươi sẽ vô hiệu hóa thiết lập giảm ngắn hạn, nhưng phá vỡ dưới năm mươi bảy nghìn bảy trăm năm mươi mở đường trực tiếp tới dải dưới Bollinger năm mươi ba nghìn tám trăm mười bốn nơi các vị thế mua mắc kẹt sẽ tiếp nhiên liệu cho đà giảm tăng tốc. Tôi đang bước vào để ủng hộ phân bổ giảm tỷ trọng, giữ chúng ta ngắn ròng năm mươi phần trăm vốn chủ sở hữu trong khi từ chối cả độ tin cậy cực đoan của phe mạo hiểm và phòng ngừa quá mức của phe thận trọng.\n\nHãy để tôi giải quyết vị trí mạo hiểm trước. Bạn đang xử lý giảm tốc động lượng như thể nó không quan trọng, nhưng trong thị trường với ATR gần ba nghìn đô la và VIX hai mươi sáu phẩy tám, bỏ qua giảm tốc đó là đường cao tốc dẫn đến thanh lọc biến động. Một vị thế ngắn ròng một trăm phần trăm với lệnh dừng ở sáu mươi hai nghìn hai trăm năm mươi trên tài khoản đòn bẩy 1x nghĩa là chỉ cần biến động ngược bốn phẩy tám phần trăm là xóa sạch toàn bộ vốn chủ sở hữu của bạn. Đó không phải quản lý rủi ro bất đối xứng, đó là canh bạc nhị phân dựa trên tâm lý đám đông. Các đầu gió vĩ mô bạn trích dẫn, như xác suất chín mươi bốn phẩy năm phần trăm tăng lãi suất Fed và M2 toàn cầu thu hẹp, là có thật, nhưng chúng cũng được biết rộng rãi và định giá nặng vào định giá năm mươi chín nghìn đô la hiện tại. Thị trường dự báo đã cho thấy xác suất một trăm phần trăm BTC-USD đóng cửa năm hai nghìn không trăm hai sáu dưới sáu mươi nghìn đô la. Theo đuổi câu chuyện đó với phơi nhiễm tối đa bỏ qua thực tế cơ học rằng số đọc histogram MACD dương trong điều kiện quá bán sâu, kết hợp với tỷ lệ mua/bán nhỏ lẻ ba phẩy một một, tạo thiết lập kinh điển cho các cú ép bán khống bạo lực. Tiền thông minh phòng ngừa downside qua put, nhưng họ cũng scalp các đợt phục hồi mà bạn dismiss là bẫy. Bằng cách loại bỏ hoàn toàn chân mua và ngắn hóa vốn hoàn toàn, bạn đang từ bỏ bộ đệm biến động mà swing trading yêu cầu, để tài khoản phơi nhiễm với một wick thanh khoản đơn lẻ lập tức vô hiệu hóa giao dịch.\n\nBây giờ đến lập trường thận trọng. Trong khi sự thận trọng của bạn về quy mô và biến động là đúng về cơ bản, kế hoạch thực thi của bạn chủ động chống lại xu hướng và để lại lợi nhuận đáng kể trên bàn. Duy trì phòng ngừa mua hai mươi lăm phần trăm trong khi M2 toàn cầu thu hẹp, dòng rút ETF spot đạt năm phẩy tám tỷ đô la và hashprice khai thác chạm đáy ATH tạo lực kéo cấu trúc hoạt động ngược mandate. Thị trường không chỉ điều chỉnh, nó đang deleveraging trong hạn hán thanh khoản, và giữ chân mua như bảo hiểm chống đảo chiều không có xác nhận kỹ thuật nào là phân bổ vốn không hiệu quả. Hơn nữa, kế hoạch chốt lời của bạn tại năm mươi lăm nghìn năm trăm là quá sớm. Bản đồ nhiệt thanh khoản rõ ràng cho thấy ba trăm bảy mươi chín triệu đô la trong cụm thanh lý mua ngồi giữa năm mươi ba nghìn năm trăm và năm mươi bảy nghìn năm trăm đô la. Nhà tạo lập thị trường thường quét các mức này trước khi đảo ngược. Chốt lời tại năm mươi lăm nghìn năm trăm phơi nhiễm bạn với cú whipsaw nơi giá giảm xuyên take profit của bạn, kích hoạt squeeze, và chạy ngược trở lại vào stop loss của bạn. Bạn đang bảo vệ vốn hung hăng đến mức bỏ qua di chuyển downside bất đối xứng mà cấu trúc vĩ mô và kỹ thuật vẫn ủng hộ.\n\nCon đường cân bằng phía trước là áp dụng mandate giảm tỷ trọng, căn chỉnh với ngắn ròng năm mươi phần trăm vốn. Điều này bảo toàn niềm tin giảm mà không đánh cược toàn bộ sổ sách vào đợt phân rã giai đoạn muộn. Tôi đang điều chỉnh sổ sách thành chân mua không phẩy không bốn bảy BTC và chân bán khống không phẩy một bốn hai BTC. Điều này cho chúng ta lợi thế định hướng trong khi duy trì đủ phơi nhiễm mua để hấp thụ đột biến hồi quy trung bình mà không tạo lực kéo carry âm. Chúng ta tôn trọng phân rã cấu trúc, nhưng chúng ta định giá vào biến động.\n\nĐây là các lệnh chờ chính xác để triển khai cho lần rà soát này. Tôi đang đặt lệnh dừng lỗ trên chân bán khống để đóng hoàn toàn vị thế nếu có đóng cửa ngày trên sáu mươi mốt nghìn tám trăm. Mức này ngồi an toàn trên 10 EMA và cấu trúc swing gần đây, bảo vệ chúng ta khỏi đảo chiều bền vững mà không bị quét sạch bởi biến động nội ngày. Tôi đang đặt lệnh take profit trên chân bán khống để giảm nó đi không phẩy không bốn bảy BTC nếu giá chạm năm mươi lăm nghìn tám trăm hoặc thấp hơn. Điều này nắm bắt dây chuyền ban đầu xuyên vùng thanh lý dày đặc đầu tiên trong khi để phần còn lại của chân bán khống định vị hưởng lợi từ đợt quét sâu hơn về dải dưới Bollinger năm mươi ba nghìn tám trăm mười bốn. Chân mua không chạm để đóng vai trò phòng ngừa biến động. Chúng ta chỉ xem xét tăng thiên hướng bán khống nếu giá từ chối mức sáu mươi mốt nghìn với khối lượng mở rộng và xác nhận đỉnh thấp. Cho đến khi đó, chúng ta tôn trọng xu hướng, tôn trọng biến động, và để vị thế định kích thước toán học nhân lợi nhuận ổn định thay vì đuổi theo cực đoan. Cách tiếp cận này công nhận đầu gió thanh khoản vĩ mô nghiêm trọng trong khi bảo vệ tài khoản khỏi hồi quy trung bình bạo lực mà môi trường biến động cao đòi hỏi. Thực thi có kỷ luật, và chúng ta sống sót qua squeeze để nắm bắt di chuyển thực sự."
-    },
-    {
-     "key": "pm",
-     "label": "Portfolio Manager",
-     "rating": "Underweight",
-     "text": "**Rating**: Underweight **Executive Summary**: Today (next 24h): Expect BTC-USD to exhibit high volatility within a $57,750–$62,250 range, dictated by a $2,888 ATR. The immediate structural bias remains lower as long as price stays below the 10 EMA at $61,213, but the deeply oversold 1D RSI (25.7) and positive MACD his",
-     "chars": 3630,
-     "stance": "Giảm",
-     "summary": "Duy trì Underweight với Short ròng ~50%, kết hợp Long phòng hờ. Ưu tiên quản lý rủi ro, chốt lời theo từng ngưỡng thanh khoản và chờ xác nhận đảo chiều rõ ràng.",
-     "points": [
-      "Giữ Long 0,0456 BTC và Short 0,1420 BTC, thay lệnh chờ.",
-      "Cắt lỗ toàn bộ Short nếu đóng cửa ngày trên $61.800.",
-      "Chốt lời Short từng bước tại $55.800 và $53.814."
-     ],
-     "vi": "**Đánh giá**: Giảm tỷ trọng (Underweight)\n\n**Tóm lược điều hành**: \nHôm nay (24h tới): Kỳ vọng BTC-USD biến động mạnh trong phạm vi $57,750–$62,250, được chi phối bởi mức ATR là $2,888. Thiên hướng cấu trúc ngắn hạn vẫn nghiêng về giảm miễn là giá duy trì dưới mức 10 EMA tại $61,213, nhưng RSI khung 1D đang ở vùng quá bán sâu (25,7) cùng thanh histogram MACD dương báo hiệu sự cạn kiệt động lực và rủi ro hồi quy trung bình nghiêm trọng. Một phiên đóng cửa ngày trên $61,800 sẽ vô hiệu hóa cấu trúc giảm ngắn hạn và buộc phải thoát toàn bộ vị thế trước lần rà soát tiếp theo, trong khi việc phá vỡ dưới $57,750 sẽ mở đường hướng tới Dải Bollinger Dưới tại $53,814. Tôi duy trì lệnh Giảm tỷ trọng (vị thế ngắn ròng ~50% vốn chủ sở hữu) bằng cách giữ nguyên các chân lệnh hiện tại (mua 0,0456 BTC, bán khống 0,1420 BTC) và thay thế toàn bộ lệnh chờ bằng thang lệnh thoát điều chỉnh theo biến động, chốt lời từng phần tại các khoảng trống thanh khoản trong khi bảo vệ chống lại các cú giật giá trong ngày.\n\nCác lệnh chờ này thay thế tất cả lệnh hiện tại:\n- stop_loss: đóng vị thế bán khống (0,1420 BTC) nếu đóng cửa ngày trên 61,800\n- stop_loss: đóng vị thế mua (0,0456 BTC) nếu đóng cửa ngày trên 61,800\n- take_profit: giảm vị thế bán khống đi 0,0470 BTC nếu chạm mức ≤ 55,800\n- take_profit: giảm vị thế bán khống đi 0,0470 BTC nếu chạm mức ≤ 53,814\n\n**Luận điểm đầu tư**: \n**Định hướng: Thiên giảm, nhưng việc thực thi bắt buộc phải tôn trọng điều kiện quá bán cực đại và mức biến động cao.**\nXu hướng giảm cấu trúc là không thể phủ nhận trên các khung thời gian 4H, 1D và 1W, và bối cảnh vĩ mô đang chủ động rút cạn thanh khoản (Polymarket định giá 94,5% khả năng Fed tăng lãi suất vào tháng 12, cung tiền M2 toàn cầu thu hẹp, và dòng tiền ròng rút khỏi ETF spot là $5,8B). Con đường kháng cự ít nhất vẫn nghiêng về giảm hướng tới cụm thanh lý vị thế mua khổng lồ $379M nằm giữa $53,500 và $57,500. Tuy nhiên, Nhà phân tích Mạo hiểm và Nhà giao dịch đang ủng hộ vị thế ngắn ròng 100% (Bán) bằng cách đóng vị thế phòng ngừa mua và thêm lệnh bán khống tại giá thị trường. Tôi từ chối rõ ràng đề xuất này dựa trên các quy tắc đã thiết lập từ các lần rà soát trước (ví dụ: 11-17, 11-21): thêm lệnh bán khống vào môi trường quá bán sâu (RSI 1D 25,7) và cấu trúc bán tháo là ví dụ điển hình của việc đuổi theo sự cạn kiệt. Một danh mục 100% bán khống với lệnh dừng lỗ chặt chẽ rủi ro biến động ngược nghiêm trọng, điều này trên tài khoản đòn bẩy 1x là một canh bạc nhị phân dựa trên tâm lý đám đông thay vì quản lý rủi ro bất đối xứng. Chúng tôi duy trì tỷ trọng phòng ngừa mua 25% để tồn tại qua rủi ro đuôi là cú ép khống ngắn bạo lực được thúc đẩy bởi tỷ lệ mua/bán trên OKX ở mức 3,11.\n\n**Tại sao kế hoạch thực thi Trung tính thắng thế:**\nCảnh báo của Nhà phân tích Thận trọng về quy mô vị thế là chính xác, nhưng chốt lời của họ tại $55,500 là quá sớm. Đúng như Nhà phân tích Trung tính chỉ ra, việc chốt lời trước vùng thanh lý dày đặc $53,5k–$57,5k rủi ro tạo ra hiện tượng \"whipsaw\" (giật ngược) nơi giá giảm, kích hoạt ép khống và bật ngược trở lại chạm lệnh dừng lỗ. Kế hoạch Trung tính chốt lời từng phần tại $55,800 để nắm bắt đợt bán tháo ban đầu, để lại phần chạy tiếp cho đợt quét Dải Bollinger Dưới sâu hơn tại $53,814. Hơn nữa, lệnh dừng lỗ đóng cửa ngày Trung tính tại $61,800 nằm an toàn phía trên 10 EMA ($61,213), bảo vệ chống lại sự đảo chiều bền vững mà không bị quét sạch bởi nhiễu biến động nội ngày theo ATR tiêu chuẩn. Lệnh dừng lỗ của Nhà phân tích Thận trọng đặt chính xác tại 10 EMA quá dễ bị tổn thương trước các thăm dò thanh khoản thông thường.\n\n**Yếu tố sẽ thay đổi quan điểm:**\n- **Nâng cấp lên Hold/Tăng tỷ trọng:** Một phiên đóng cửa ngày trên $61,800 với khối lượng mở rộng và RSI chiếm lại mức 30, báo hiệu kênh giảm đã bị vô hiệu hóa về mặt cấu trúc và động lượng đã ổn định.\n- **Hạ cấp xuống Sell:** Nếu giá đi ngang, RSI thiết lập lại trên 30, và sau đó phá vỡ xuống với khối lượng mới và dòng stablecoin rút ròng, xác nhận xu hướng giảm tiếp tục mà không có bẫy cạn kiệt. Chúng tôi không gia tăng áp lực bán lên 100% ròng trong khi RSI vẫn duy trì dưới 30."
-    }
-   ],
-   "mtf": [
-    {
-     "tf": "4H",
-     "close": 59344.1,
-     "ema20": 60010.1,
-     "ema50": 60846.4,
-     "rsi14": 41.4,
-     "trend": "down"
-    },
-    {
-     "tf": "1D",
-     "close": 59344.1,
-     "ema20": 64368,
-     "ema50": 70614.6,
-     "rsi14": 25.7,
-     "trend": "down"
-    },
-    {
-     "tf": "1W",
-     "close": 61240,
-     "ema20": 74200.6,
-     "ema50": 77231.9,
-     "rsi14": 35.4,
-     "trend": "down"
-    }
-   ],
-   "mandate": "perp-mtf-hedge",
-   "deepModel": "qwen3.7-max",
-   "quickModel": "qwen3.6-plus",
-   "secs": 1280.6,
-   "feeds": {
-    "patched": true,
-    "reddit": {
-     "source": "oauth-failed",
-     "error": "RuntimeError: Reddit từ chối id/secret (401) — id dài 47 ký tự, secret dài 29 ký tự; kiểm tra app loại 'script', id = chuỗi dưới 'personal use script', secret = dòng 'secret'"
-    },
-    "santiment": {
-     "sources": {
-      "REDDIT": 2,
-      "TWITTER_CRYPTO": 2,
-      "ALL": 2
-     },
-     "contextWords": 2,
-     "reddit": [
-      "bitcoin",
-      "prop",
-      "trading"
-     ],
-     "dropped": [
-      "s21",
-      "argentina",
-      "milei",
-      "wtc",
-      "issue",
-      "money",
-      "use",
-      "apex",
-      "account",
-      "know",
-      "performed",
-      "live",
-      "black",
-      "friday",
-      "thanksgiving",
-      "brazil",
-      "bangkok",
-      "happy",
-      "cowboys",
-      "december",
-      "flagship",
-      "dec",
-      "wlfi",
-      "liberty",
-      "leopold",
-      "trump",
-      "justin",
-      "united",
-      "regulators",
-      "aschenbrenner"
-     ]
-    },
-    "telegram": {
-     "WatcherGuru": 8,
-     "whale_alert_io": 8,
-     "cointelegraph": 8,
-     "binance_announcements": 8
-    },
-    "funding": {
-     "OKX": {
-      "rate": 0.0000524766725313,
-      "oiBtc": 32425
-     },
-     "Bybit": {
-      "rate": 0.00003505,
-      "oiBtc": 69914
-     },
-     "Binance": {
-      "rate": 0.00005832,
-      "oiBtc": 98726
-     },
-     "Hyperliquid": {
-      "rate": -0.000130012,
-      "oiBtc": 36846
-     }
-    },
-    "positioning": {
-     "OKX long/short + taker": {
-      "lsRatio": 3.11,
-      "takerBS": 0.958
-     },
-     "Deribit options": {
-      "dvol": 54.48,
-      "pcr": 0.81
-     },
-     "Fear & Greed": {
-      "fng": 11,
-      "fngLabel": "Extreme Fear"
-     },
-     "Coinbase premium": {
-      "cbPremium": -54.8,
-      "cbBase": -91
-     },
-     "Stablecoin supply": {
-      "stable7d": -0.4
-     },
-     "Hyperliquid liquidations": {
-      "liqLong": 7085251,
-      "liqShort": 95572
-     },
-     "Liquidation heatmap (est.)": {
-      "venues": 3,
-      "up5": 259363258,
-      "dn5": 378888642,
-      "topUp": [
-       62750,
-       135001006
-      ],
-      "topDn": [
-       55250,
-       155660816
-      ]
-     },
-     "OKX liquidations": {
-      "long": 4234806,
-      "short": 1054059,
-      "hours": 23.1
-     },
-     "Hyperliquid liquidation map": {
-      "bigLong": [
-       56700,
-       14070422
-      ],
-      "bigShort": [
-       64700,
-       41523151
-      ]
-     }
-    },
-    "x": {
-     "posts": 0,
-     "note": "X API key not configured (secret X_BEARER_TOKEN)"
-    }
-   },
-   "today": {
-    "price": 59190.3,
-    "at": "2026-11-29T00:27:42+00:00",
-    "dvol": 54.48,
-    "sigma": 1688,
-    "lo": 57502,
-    "hi": 60878,
-    "above": [
-     {
-      "price": 61800,
-      "what": "lệnh chờ PM: Cắt lỗ: đóng chân short khi nến ngày đóng trên 61,800"
-     },
-     {
-      "price": 62750,
-      "what": "cụm thanh lý short ước tính ~$135M"
-     },
-     {
-      "price": 64368,
-      "what": "EMA20 khung ngày"
-     }
-    ],
-    "below": [
-     {
-      "price": 55800,
-      "what": "lệnh chờ PM: Chốt lời: giảm chân short 0.0470 BTC khi giá ≤ 55,800"
-     },
-     {
-      "price": 55250,
-      "what": "cụm thanh lý long ước tính ~$156M"
-     },
-     {
-      "price": 53814,
-      "what": "lệnh chờ PM: Chốt lời: giảm chân short 0.0470 BTC khi giá ≤ 53,814"
-     }
-    ]
-   },
-   "marketData": {
-    "patched": true,
-    "table": "okx:BTC-USDT → 2026-11-28",
-    "source": "okx:BTC-USDT",
-    "latest": "2026-11-28",
-    "rows": 899
-   },
-   "macro": {
-    "polymarket": "crypto bitcoin",
-    "patched": true,
-    "served": [
-     "DFF",
-     "CPIAUCSL",
-     "UNRATE",
-     "VIXCLS",
-     "DGS10"
-    ]
-   }
+   "error": "APIStatusError: Error code: 402 - Available balance: -6.4681 credits, Minimum required: 0.1 credits (request_id: 071b9787-70c9-4e17-9c8c-2fb6a6f5e9bf)",
+   "stage": "agents",
+   "reason": null,
+   "agents": null,
+   "mtf": null,
+   "mandate": null,
+   "deepModel": null,
+   "quickModel": null,
+   "secs": null,
+   "feeds": null,
+   "today": null,
+   "marketData": null,
+   "macro": null
   },
   "lastOk": {
    "perpSide": "SHORT",
@@ -11824,6 +11449,18 @@
    }
   },
   "recent": [
+   {
+    "perpSide": null,
+    "perpOrder": null,
+    "tradeDate": "2026-11-29",
+    "at": "2026-11-30T01:35:46+00:00",
+    "signal": null,
+    "price": 60393.2,
+    "order": null,
+    "error": "APIStatusError: Error code: 402 - Available balance: -6.4681 credits, Minimum required: 0.1 credits (request_id: 071b9787-70c9-4e17-9c8c-2fb6a6f5e9bf)",
+    "stage": "agents",
+    "reason": null
+   },
    {
     "perpSide": "SHORT",
     "perpOrder": null,
@@ -12712,19 +12349,6 @@
     "error": null,
     "stage": null,
     "reason": "**Rating**: Underweight\n\n**Executive Summary**: Rated Underweight: hold a net short of about 50% of equity. Long leg 0.0332 BTC (≈25%), short leg 0.1028 BTC (≈75%), net short ≈0.0696 BTC. Both legs stay as they are, since they already match the Underweight target (≈0.034 / ≈0.102 BTC at 74.8K on 10,167.64 equity). Do not add shorts into 73–74.5K support and do not add longs. Resting orders: (1) Short leg: reduce 0.0350 BTC on a daily close above 79,000. (2) Both legs: close entirely on a daily close above 81,100. (3) Short leg: close the remaining short if price touches 83,000. (4) Long leg: c"
-   },
-   {
-    "perpSide": "SHORT",
-    "perpOrder": null,
-    "tradeDate": "2026-11-08",
-    "at": "2026-11-09T08:31:09+00:00",
-    "signal": "Underweight",
-    "price": 74213.2,
-    "equity": 10196.3,
-    "order": null,
-    "error": null,
-    "stage": null,
-    "reason": "**Rating**: Underweight\n\n**Executive Summary**: Underweight BTC-USD: net short 50%, long 25% and short 75%. The book already has this shape (long 0.0332 BTC, short 0.1028 BTC, net -0.0696 BTC), so neither leg trades today and no top-ups are allowed. All current resting orders are replaced with these: SHORT reduce 0.0350 BTC on a daily close above 79,000. SHORT close all remaining and LONG close all 0.0332 BTC on a daily close above 81,100. SHORT close all remaining on a touch at or above 83,000. LONG close all 0.0332 BTC and SHORT reduce 0.0150 BTC on a daily close below 73,100. SHORT take pro"
    }
   ],
   "equityLog": [
@@ -13655,11 +13279,17 @@
      "bias": "Đi ngang",
      "lo": 56651,
      "hi": 65887,
-     "result": null
+     "result": {
+      "close": 60009,
+      "inRange": true,
+      "actual": "Đi ngang",
+      "dirOk": true,
+      "changePct": -2.06
+     }
     }
    ]
   },
-  "cash": 10891.9,
+  "cash": 10892.53,
   "qty": -0.096384076748271,
   "avgPrice": 62359.63648550282,
   "perp": {
@@ -14111,14 +13741,14 @@
    "leverage": 1,
    "venue": "okx",
    "startCapital": 10000,
-   "wallet": 10891.9,
+   "wallet": 10892.53,
    "qty": -0.096384076748271,
    "entry": 62359.63648550282,
    "side": "SHORT",
    "equity": 11197.37,
    "liq": 174492.33,
    "fees": 39.47,
-   "funding": -11.02,
+   "funding": -11.65,
    "realized": 920.35,
    "liquidations": 0,
    "lastError": null,
