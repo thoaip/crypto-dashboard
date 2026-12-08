@@ -825,7 +825,9 @@ function renderPanels(){
     (fg?stat("😱 Fear & Greed",fg.value+" · "+fg.classification,fg.value<=25?"r":fg.value>=75?"g":"y"):"")+
     (fr!=null?stat("📉 Funding BTC",(fr>0?"+":"")+fr.toFixed(4)+"%",fr>0?"r":"g"):"")+
     (cb!=null?stat("🇺🇸 Coinbase prem",(cb>0?"+":"")+fmt(cb),cb<=-30?"r":cb>=30?"g":""):"")+
-    (ex.etf?stat("💵 ETF (7d)",(ex.etf.net7DaysUsd>0?"+":"")+usdBig(ex.etf.net7DaysUsd),ex.etf.net7DaysUsd<0?"r":"g"):"")+
+    (ex.etf&&ex.etf.latestNetInflowUsd!=null?stat("💵 ETF phiên "+(ex.etf.latestDate?ex.etf.latestDate.slice(8,10)+"/"+ex.etf.latestDate.slice(5,7):"mới nhất"),(ex.etf.latestNetInflowUsd>0?"+":"")+usdBig(ex.etf.latestNetInflowUsd),ex.etf.latestNetInflowUsd<0?"r":"g"):"")+
+    (ex.etf&&ex.etf.partial&&ex.etf.partial.date?stat(`<span title="Farside: còn quỹ chưa báo số phiên này — số sẽ còn đổi">⏳ ETF ${ex.etf.partial.date.slice(8,10)}/${ex.etf.partial.date.slice(5,7)} (chưa đủ)</span>`,(ex.etf.partial.netInflowUsd>0?"+":"")+usdBig(ex.etf.partial.netInflowUsd),"y"):"")+
+    (ex.etf?stat("💵 ETF 7 phiên"+(ex.etf.source==="farside"?" · Farside":""),(ex.etf.net7DaysUsd>0?"+":"")+usdBig(ex.etf.net7DaysUsd),ex.etf.net7DaysUsd<0?"r":"g"):"")+
     (ex.breadth?stat("📊 Breadth",ex.breadth.green+"/"+ex.breadth.count+" ("+ex.breadth.pctGreen+"%)",ex.breadth.pctGreen>=70?"g":ex.breadth.pctGreen<=30?"r":"y"):"")+
     (s&&s.community?stat("🗣️ Cộng đồng",s.community.upPct+"% ↑",s.community.net==="long"?"g":s.community.net==="short"?"r":""):"")+
     (ex.macro?stat("🔺 BTC.D",ex.macro.btcDominance+"%",""):"")+
