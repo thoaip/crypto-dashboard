@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T22:58:06.338Z",
- "generatedAtVN": "05:58 14-12",
+ "generatedAt": "2026-12-14T03:51:26.549Z",
+ "generatedAtVN": "10:51 14-12",
  "order": [
   "BTC",
   "ETH",
@@ -14,13 +14,6 @@
    "qqe": {
     "tf": "4h",
     "candles": [
-     [
-      1794326400000,
-      73224.7,
-      73651.9,
-      72750,
-      73495.4
-     ],
      [
       1794340800000,
       73443.4,
@@ -1412,11 +1405,18 @@
       47970.1,
       48038.9,
       47622.5,
-      47856.2
+      47625.6
+     ],
+     [
+      1797206400000,
+      47608.9,
+      47999.8,
+      47149.8,
+      47499.7
      ]
     ],
     "long": [
-     1795348800000,
+     1795363200000,
      1795636800000,
      1795982400000,
      1796097600000,
@@ -1434,43 +1434,43 @@
    "tvSymbol": "BINANCE:BTCUSDT",
    "liveBase": "BTC",
    "price": {
-    "last": 47856.2,
-    "change24h": 0.4582485793874205,
+    "last": 47499.7,
+    "change24h": -0.22936887850801,
     "high24h": 48713.3,
-    "low24h": 47416.3
+    "low24h": 47149.8
    },
    "council": {
     "direction": "SHORT",
-    "confidence": "low",
-    "strengthLabel": "low",
+    "confidence": "medium",
+    "strengthLabel": "medium",
     "calibrated": false,
     "decision": {
      "choice": "SHORT",
      "scores": {
       "LONG": 0,
-      "SHORT": 0.208,
-      "NEUTRAL": 0.792
+      "SHORT": 0.315,
+      "NEUTRAL": 0.685
      },
-     "strength": 0.208,
-     "strengthLabel": "low",
-     "agreement": 0.64,
+     "strength": 0.315,
+     "strengthLabel": "medium",
+     "agreement": 0.75,
      "counterTrend": false,
      "calibrated": false
     },
-    "consensus": -0.208,
-    "agreement": 64,
+    "consensus": -0.315,
+    "agreement": 75,
     "counterTrend": false,
     "tiers": {
      "regime": {
       "dir": "SHORT",
-      "score": -0.495
+      "score": -0.494
      },
      "setup": {
-      "dir": "NEUTRAL",
+      "dir": "SHORT",
       "gated": false
      },
      "trigger": {
-      "dir": "LONG",
+      "dir": "NEUTRAL",
       "gated": true
      }
     },
@@ -1488,13 +1488,6 @@
       "weight": 1.2,
       "tier": "regime",
       "dot": "red"
-     },
-     {
-      "name": "Volume",
-      "vote": 1,
-      "weight": 0.91,
-      "tier": "trigger",
-      "dot": "green"
      },
      {
       "name": "SMC",
@@ -1518,11 +1511,18 @@
       "dot": "red"
      },
      {
-      "name": "Patterns",
-      "vote": 0.6,
-      "weight": 1.85,
-      "tier": "setup",
+      "name": "Volume",
+      "vote": 0.65,
+      "weight": 0.91,
+      "tier": "trigger",
       "dot": "green"
+     },
+     {
+      "name": "Derivatives",
+      "vote": -0.66,
+      "weight": 0.7,
+      "tier": "trigger",
+      "dot": "red"
      },
      {
       "name": "Macro",
@@ -1539,18 +1539,18 @@
       "dot": "red"
      },
      {
+      "name": "Patterns",
+      "vote": -0.42,
+      "weight": 1.85,
+      "tier": "setup",
+      "dot": "red"
+     },
+     {
       "name": "Momentum",
-      "vote": 0.2,
+      "vote": 0.22,
       "weight": 1.39,
       "tier": "trigger",
       "dot": "green"
-     },
-     {
-      "name": "Derivatives",
-      "vote": -0.28,
-      "weight": 0.7,
-      "tier": "trigger",
-      "dot": "red"
      },
      {
       "name": "Kronos",
@@ -1570,26 +1570,38 @@
    },
    "expert": {
     "verdict": "3 khung đồng pha SHORT — thuận xu hướng, vào theo style.",
-    "scalp": {
+    "scalp": null,
+    "day": {
      "dir": "SHORT",
      "entry": [
-      47856,
-      47964
+      47932,
+      48116
      ],
-     "sl": 48073,
+     "sl": 48448,
      "tp": [
-      47694,
-      47531
+      47747,
+      47150,
+      46184
      ],
-     "rr": 2.3,
-     "method": "atr",
+     "rr": 2.06,
+     "method": "fib",
+     "fib": {
+      "f0": 48713,
+      "f382": 47747,
+      "f500": 47932,
+      "f618": 48116,
+      "f786": 48379,
+      "f100": 47150,
+      "ext1618": 46184
+     },
+     "meetsMinRR": true,
      "reasons": [
       "MACD−",
       "ST↓",
-      "VWAP↓"
+      "VWAP↓",
+      "RSI44"
      ]
     },
-    "day": null,
     "swing": {
      "dir": "SHORT",
      "entry": [
@@ -1619,49 +1631,49 @@
    "indicators": [
     {
      "tf": "1D",
-     "rsi": 32.87,
+     "rsi": 31.99,
      "macd": "bull",
-     "stoch": 34.07,
+     "stoch": 32.35,
      "st": "down",
      "extra": "ADX 49 · EMA death"
     },
     {
      "tf": "4H",
-     "rsi": 50.49,
+     "rsi": 47.56,
      "macd": "bull",
-     "stoch": 62.73,
+     "stoch": 47.23,
      "st": "up",
      "extra": "Ichi inside"
     },
     {
      "tf": "1H",
-     "rsi": 49,
+     "rsi": 44,
      "macd": "bear",
-     "stoch": 47,
-     "st": 1,
+     "stoch": 35,
+     "st": -1,
      "extra": "VWAP below"
     },
     {
      "tf": "15m",
-     "rsi": 48,
+     "rsi": 46,
      "macd": "bear",
-     "stoch": 56,
-     "st": -1,
+     "stoch": 47,
+     "st": 1,
      "extra": ""
     }
    ],
    "cycle": {
     "regime": "DEEP BEAR / vùng đáy chu kỳ",
-    "ma200w": 68982.24,
-    "mayer": 0.69,
+    "ma200w": 68980.45,
+    "mayer": 0.68,
     "weeklyMacdBear": true,
     "supports": [],
-    "piGapPct": 15.7
+    "piGapPct": 15.4
    },
    "derivatives": {
-    "fundingRate": -0.00003,
+    "fundingRate": 0.000005,
     "coinbasePremium": {
-     "gap": -36.76,
+     "gap": -81.23,
      "signal": "🔴 bearish (xả)"
     }
    },
@@ -1682,7 +1694,7 @@
      "color": "#3b82f6"
     },
     {
-     "price": 68982.24,
+     "price": 68980.45,
      "label": "MA200W",
      "color": "#a855f7"
     },
@@ -1698,13 +1710,6 @@
    "qqe": {
     "tf": "4h",
     "candles": [
-     [
-      1794326400000,
-      2025.4,
-      2048.5,
-      2010.6,
-      2045.3
-     ],
      [
       1794340800000,
       2044.1,
@@ -3094,13 +3099,20 @@
      [
       1797192000000,
       1475.6,
-      1480.5,
+      1482.1,
       1467.7,
+      1470.8
+     ],
+     [
+      1797206400000,
+      1469.5,
+      1488.7,
+      1457.6,
       1474.9
      ]
     ],
     "long": [
-     1795348800000,
+     1795363200000,
      1795651200000,
      1795996800000,
      1796544000000,
@@ -3116,10 +3128,10 @@
    "tvSymbol": "BINANCE:ETHUSDT",
    "liveBase": "ETH",
    "price": {
-    "last": 1474.86,
-    "change24h": 1.0870459218642905,
+    "last": 1474.93,
+    "change24h": 0.3667814418117233,
     "high24h": 1496.65,
-    "low24h": 1452.74
+    "low24h": 1457.57
    },
    "council": {
     "direction": "SHORT",
@@ -3130,22 +3142,22 @@
      "choice": "SHORT",
      "scores": {
       "LONG": 0,
-      "SHORT": 0.21,
-      "NEUTRAL": 0.79
+      "SHORT": 0.22,
+      "NEUTRAL": 0.78
      },
-     "strength": 0.21,
+     "strength": 0.22,
      "strengthLabel": "low",
      "agreement": 0.45,
      "counterTrend": false,
      "calibrated": false
     },
-    "consensus": -0.21,
+    "consensus": -0.22,
     "agreement": 45,
     "counterTrend": false,
     "tiers": {
      "regime": {
       "dir": "SHORT",
-      "score": -0.513
+      "score": -0.509
      },
      "setup": {
       "dir": "NEUTRAL",
@@ -3172,13 +3184,6 @@
       "dot": "red"
      },
      {
-      "name": "Volume",
-      "vote": 1,
-      "weight": 0.91,
-      "tier": "trigger",
-      "dot": "green"
-     },
-     {
       "name": "SMC",
       "vote": -0.36,
       "weight": 1.53,
@@ -3190,6 +3195,13 @@
       "vote": 0.7,
       "weight": 1,
       "tier": "regime",
+      "dot": "green"
+     },
+     {
+      "name": "Volume",
+      "vote": 0.65,
+      "weight": 0.91,
+      "tier": "trigger",
       "dot": "green"
      },
      {
@@ -3253,67 +3265,94 @@
    "expert": {
     "verdict": "3 khung đồng pha SHORT — thuận xu hướng, vào theo style.",
     "scalp": {
+     "dir": "LONG",
+     "entry": [
+      1469,
+      1473
+     ],
+     "sl": 1463,
+     "tp": [
+      1477,
+      1489,
+      1508
+     ],
+     "rr": 2.09,
+     "method": "fib",
+     "fib": {
+      "f0": 1458,
+      "f382": 1477,
+      "f500": 1473,
+      "f618": 1469,
+      "f786": 1464,
+      "f100": 1489,
+      "ext1618": 1508
+     },
+     "meetsMinRR": true,
+     "reasons": [
+      "MACD+",
+      "ST↑",
+      "VWAP↑"
+     ]
+    },
+    "day": {
      "dir": "SHORT",
      "entry": [
       1475,
-      1477
+      1492
      ],
-     "sl": 1482,
+     "sl": 1509,
      "tp": [
-      1472,
-      1463,
-      1450
+      1447,
+      1419
      ],
-     "rr": 2.16,
-     "method": "fib",
-     "fib": {
-      "f0": 1486,
-      "f382": 1472,
-      "f500": 1475,
-      "f618": 1477,
-      "f786": 1481,
-      "f100": 1463,
-      "ext1618": 1450
-     },
-     "meetsMinRR": true,
+     "rr": 2.6,
+     "method": "atr",
      "reasons": [
       "MACD−",
       "ST↓",
       "VWAP↓"
      ]
     },
-    "day": null,
     "swing": {
      "dir": "SHORT",
      "entry": [
-      1475,
-      1533
+      1477,
+      1492
      ],
-     "sl": 1574,
+     "sl": 1519,
      "tp": [
-      1326,
-      1277,
-      1177
+      1461,
+      1412,
+      1332
      ],
-     "rr": 3.2,
-     "method": "atr-fallback",
-     "fib": null
+     "rr": 2.1,
+     "method": "fibonacci",
+     "fib": {
+      "f0": 1541,
+      "f382": 1461,
+      "f500": 1477,
+      "f618": 1492,
+      "f786": 1514,
+      "f100": 1412,
+      "ext1618": 1332
+     },
+     "meetsMinRR": true
     }
    },
    "indicators": [
     {
      "tf": "1D",
-     "rsi": 36.41,
+     "rsi": 36.45,
      "macd": "bull",
-     "stoch": 47.98,
+     "stoch": 48,
      "st": "down",
-     "extra": "ADX 41 · EMA death"
+     "extra": "ADX 40 · EMA death"
     },
     {
      "tf": "4H",
      "rsi": 52.37,
      "macd": "bull",
-     "stoch": 65.6,
+     "stoch": 64.6,
      "st": "down",
      "extra": "Ichi inside"
     },
@@ -3321,16 +3360,16 @@
      "tf": "1H",
      "rsi": 50,
      "macd": "bear",
-     "stoch": 44,
-     "st": 1,
+     "stoch": 56,
+     "st": -1,
      "extra": "VWAP below"
     },
     {
      "tf": "15m",
-     "rsi": 48,
-     "macd": "bear",
+     "rsi": 50,
+     "macd": "bull",
      "stoch": 56,
-     "st": -1,
+     "st": 1,
      "extra": ""
     }
    ],
@@ -3340,28 +3379,28 @@
     "mayer": 0.72,
     "weeklyMacdBear": true,
     "supports": [],
-    "piGapPct": 7.8
+    "piGapPct": 7.6
    },
    "derivatives": {
-    "fundingRate": -0.000015,
+    "fundingRate": -0.000019,
     "coinbasePremium": {
-     "gap": -0.72,
+     "gap": -2.69,
      "signal": "⚪ trung tính"
     }
    },
    "levels": [
     {
-     "price": 1533,
+     "price": 1492,
      "label": "Entry SHORT",
      "color": "#ef4444"
     },
     {
-     "price": 1574,
+     "price": 1519,
      "label": "SL",
      "color": "#f59e0b"
     },
     {
-     "price": 1326,
+     "price": 1461,
      "label": "TP1",
      "color": "#3b82f6"
     },
@@ -3371,7 +3410,7 @@
      "color": "#a855f7"
     },
     {
-     "price": 1403,
+     "price": 1412,
      "label": "Hỗ trợ",
      "color": "#64748b"
     }
@@ -3382,13 +3421,6 @@
    "qqe": {
     "tf": "4h",
     "candles": [
-     [
-      1794326400000,
-      82.29,
-      83.27,
-      81.55,
-      82.95
-     ],
      [
       1794340800000,
       82.94,
@@ -4780,13 +4812,20 @@
       57.87,
       58.05,
       57.29,
-      57.73
+      57.52
+     ],
+     [
+      1797206400000,
+      57.46,
+      58,
+      56.83,
+      57.82
      ]
     ],
     "long": [
-     1795348800000,
+     1795363200000,
      1795651200000,
-     1795968000000,
+     1795996800000,
      1796529600000,
      1797134400000
     ],
@@ -4800,10 +4839,10 @@
    "tvSymbol": "BINANCE:SOLUSDT",
    "liveBase": "SOL",
    "price": {
-    "last": 57.73,
-    "change24h": 1.032551627581379,
+    "last": 57.82,
+    "change24h": 0.6265227984684998,
     "high24h": 58.7,
-    "low24h": 56.87
+    "low24h": 56.83
    },
    "council": {
     "direction": "SHORT",
@@ -4814,29 +4853,29 @@
      "choice": "SHORT",
      "scores": {
       "LONG": 0,
-      "SHORT": 0.287,
-      "NEUTRAL": 0.713
+      "SHORT": 0.254,
+      "NEUTRAL": 0.746
      },
-     "strength": 0.287,
+     "strength": 0.254,
      "strengthLabel": "medium",
-     "agreement": 0.61,
+     "agreement": 0.5,
      "counterTrend": false,
      "calibrated": false
     },
-    "consensus": -0.287,
-    "agreement": 61,
+    "consensus": -0.254,
+    "agreement": 50,
     "counterTrend": false,
     "tiers": {
      "regime": {
       "dir": "SHORT",
-      "score": -0.709
+      "score": -0.708
      },
      "setup": {
-      "dir": "NEUTRAL",
+      "dir": "LONG",
       "gated": true
      },
      "trigger": {
-      "dir": "NEUTRAL",
+      "dir": "LONG",
       "gated": true
      }
     },
@@ -4856,6 +4895,13 @@
       "dot": "red"
      },
      {
+      "name": "Momentum",
+      "vote": 0.64,
+      "weight": 1.39,
+      "tier": "trigger",
+      "dot": "green"
+     },
+     {
       "name": "Sentiment",
       "vote": 0.7,
       "weight": 1,
@@ -4870,31 +4916,17 @@
       "dot": "red"
      },
      {
+      "name": "SMC",
+      "vote": 0.36,
+      "weight": 1.53,
+      "tier": "setup",
+      "dot": "green"
+     },
+     {
       "name": "Macro",
       "vote": -1,
       "weight": 0.5,
       "tier": "regime",
-      "dot": "red"
-     },
-     {
-      "name": "Momentum",
-      "vote": 0.25,
-      "weight": 1.39,
-      "tier": "trigger",
-      "dot": "green"
-     },
-     {
-      "name": "Patterns",
-      "vote": 0.4,
-      "weight": 1.85,
-      "tier": "setup",
-      "dot": "green"
-     },
-     {
-      "name": "SMC",
-      "vote": -0.1,
-      "weight": 1.53,
-      "tier": "setup",
       "dot": "red"
      },
      {
@@ -4919,6 +4951,13 @@
       "dot": "gray"
      },
      {
+      "name": "Patterns",
+      "vote": 0,
+      "weight": 1.85,
+      "tier": "setup",
+      "dot": "gray"
+     },
+     {
       "name": "ETFFlow",
       "vote": 0,
       "weight": 1.2,
@@ -4935,54 +4974,54 @@
     ]
    },
    "expert": {
-    "verdict": "Khung lớn SHORT (cấu trúc giảm) nhưng intraday đang HỒI (1h/15m bull) → Scalp/Day có thể LONG nhịp hồi về kháng cự, rồi ĐẢO sang SHORT swing tại đó. Đừng short đuổi đáy.",
+    "verdict": "3 khung đồng pha SHORT — thuận xu hướng, vào theo style.",
     "scalp": {
-     "dir": "SHORT",
+     "dir": "LONG",
      "entry": [
       58,
       58
      ],
-     "sl": 58,
+     "sl": 57,
      "tp": [
-      57,
-      57
+      58,
+      59
      ],
      "rr": 2.3,
      "method": "atr",
      "reasons": [
-      "MACD−",
-      "ST↓",
+      "MACD+",
+      "ST↑",
       "VWAP↑"
      ]
     },
     "day": {
-     "dir": "LONG",
+     "dir": "SHORT",
      "entry": [
-      57.57,
-      57.79
+      57.77,
+      57.99
      ],
-     "sl": 57.19,
+     "sl": 58.39,
      "tp": [
-      58,
-      58.7,
-      59.83
+      57.54,
+      56.83,
+      55.67
      ],
-     "rr": 2.09,
+     "rr": 2.02,
      "method": "fib",
      "fib": {
-      "f0": 56.87,
-      "f382": 58,
-      "f500": 57.79,
-      "f618": 57.57,
-      "f786": 57.26,
-      "f100": 58.7,
-      "ext1618": 59.83
+      "f0": 58.7,
+      "f382": 57.54,
+      "f500": 57.77,
+      "f618": 57.99,
+      "f786": 58.3,
+      "f100": 56.83,
+      "ext1618": 55.67
      },
      "meetsMinRR": true,
      "reasons": [
-      "MACD+",
-      "ST↑",
-      "VWAP↓"
+      "MACD−",
+      "ST↓",
+      "VWAP↑"
      ]
     },
     "swing": {
@@ -5014,34 +5053,34 @@
    "indicators": [
     {
      "tf": "1D",
-     "rsi": 32.21,
+     "rsi": 32.48,
      "macd": "bull",
-     "stoch": 22.3,
+     "stoch": 22.72,
      "st": "down",
      "extra": "ADX 39 · EMA death"
     },
     {
      "tf": "4H",
-     "rsi": 45.36,
+     "rsi": 46.34,
      "macd": "bull",
-     "stoch": 64.07,
+     "stoch": 67.41,
      "st": "down",
      "extra": "Ichi below"
     },
     {
      "tf": "1H",
-     "rsi": 50,
-     "macd": "bull",
-     "stoch": 61,
-     "st": 1,
-     "extra": "VWAP below"
+     "rsi": 53,
+     "macd": "bear",
+     "stoch": 81,
+     "st": -1,
+     "extra": "VWAP above"
     },
     {
      "tf": "15m",
-     "rsi": 50,
-     "macd": "bear",
-     "stoch": 58,
-     "st": -1,
+     "rsi": 54,
+     "macd": "bull",
+     "stoch": 85,
+     "st": 1,
      "extra": ""
     }
    ],
@@ -5051,10 +5090,10 @@
     "mayer": 0.67,
     "weeklyMacdBear": true,
     "supports": [],
-    "piGapPct": 3.2
+    "piGapPct": 3
    },
    "derivatives": {
-    "fundingRate": -0.00003,
+    "fundingRate": -0.000032,
     "coinbasePremium": {
      "gap": -0.07,
      "signal": "⚪ trung tính"
@@ -5093,13 +5132,6 @@
    "qqe": {
     "tf": "4h",
     "candles": [
-     [
-      1794326400000,
-      677.35,
-      678.77,
-      671.18,
-      673.63
-     ],
      [
       1794340800000,
       675.39,
@@ -6489,13 +6521,20 @@
      [
       1797192000000,
       449.37,
-      451.42,
+      451.76,
       448.83,
-      448.89
+      450.88
+     ],
+     [
+      1797206400000,
+      449.11,
+      451.56,
+      446.5,
+      447.36
      ]
     ],
     "long": [
-     1795348800000,
+     1795363200000,
      1795651200000,
      1795996800000,
      1796544000000,
@@ -6511,10 +6550,10 @@
    "tvSymbol": "BINANCE:BNBUSDT",
    "liveBase": "BNB",
    "price": {
-    "last": 448.89,
-    "change24h": -0.5494383764982165,
+    "last": 447.36,
+    "change24h": -0.3896595488855736,
     "high24h": 544.73,
-    "low24h": 448.3
+    "low24h": 446.5
    },
    "council": {
     "direction": "NEUTRAL",
@@ -6525,22 +6564,22 @@
      "choice": "NEUTRAL",
      "scores": {
       "LONG": 0,
-      "SHORT": 0.094,
-      "NEUTRAL": 0.906
+      "SHORT": 0.127,
+      "NEUTRAL": 0.873
      },
-     "strength": 0.094,
+     "strength": 0.127,
      "strengthLabel": "low",
      "agreement": 0.42,
      "counterTrend": false,
      "calibrated": false
     },
-    "consensus": -0.094,
+    "consensus": -0.127,
     "agreement": 42,
     "counterTrend": false,
     "tiers": {
      "regime": {
       "dir": "SHORT",
-      "score": -0.408
+      "score": -0.405
      },
      "setup": {
       "dir": "LONG",
@@ -6561,14 +6600,14 @@
      },
      {
       "name": "Patterns",
-      "vote": 1,
+      "vote": 0.5,
       "weight": 1.85,
       "tier": "setup",
       "dot": "green"
      },
      {
       "name": "Momentum",
-      "vote": 0.52,
+      "vote": 0.54,
       "weight": 1.39,
       "tier": "trigger",
       "dot": "green"
@@ -6650,47 +6689,58 @@
     "scalp": {
      "dir": "SHORT",
      "entry": [
-      450.07,
-      450.45
+      449.13,
+      449.75
      ],
-     "sl": 451.12,
+     "sl": 450.83,
      "tp": [
-      449.68,
-      448.44,
-      446.43
+      448.51,
+      446.5,
+      443.25
      ],
-     "rr": 2.1,
+     "rr": 2.11,
      "method": "fib",
      "fib": {
-      "f0": 451.69,
-      "f382": 449.68,
-      "f500": 450.07,
-      "f618": 450.45,
-      "f786": 450.99,
-      "f100": 448.44,
-      "ext1618": 446.43
+      "f0": 451.76,
+      "f382": 448.51,
+      "f500": 449.13,
+      "f618": 449.75,
+      "f786": 450.63,
+      "f100": 446.5,
+      "ext1618": 443.25
      },
      "meetsMinRR": true,
      "reasons": [
       "MACD−",
       "ST↓",
       "VWAP↓",
-      "RSI37"
+      "RSI41"
      ]
     },
     "day": {
      "dir": "SHORT",
      "entry": [
-      449,
-      455
+      495.62,
+      507.21
      ],
-     "sl": 462,
+     "sl": 526.66,
      "tp": [
-      438,
-      427
+      484.02,
+      446.5,
+      385.79
      ],
-     "rr": 2.6,
-     "method": "atr",
+     "rr": 2.18,
+     "method": "fib",
+     "fib": {
+      "f0": 544.73,
+      "f382": 484.02,
+      "f500": 495.62,
+      "f618": 507.21,
+      "f786": 523.71,
+      "f100": 446.5,
+      "ext1618": 385.79
+     },
+     "meetsMinRR": true,
      "reasons": [
       "MACD−",
       "ST↓",
@@ -6703,17 +6753,17 @@
    "indicators": [
     {
      "tf": "1D",
-     "rsi": 30.75,
+     "rsi": 30.63,
      "macd": "bull",
-     "stoch": 22.35,
+     "stoch": 21.64,
      "st": "down",
      "extra": "ADX 36 · EMA death"
     },
     {
      "tf": "4H",
-     "rsi": 48,
+     "rsi": 46.08,
      "macd": "bull",
-     "stoch": 8.07,
+     "stoch": 5.27,
      "st": "down",
      "extra": "Ichi inside"
     },
@@ -6721,15 +6771,15 @@
      "tf": "1H",
      "rsi": 43,
      "macd": "bear",
-     "stoch": 0,
+     "stoch": 16,
      "st": -1,
      "extra": "VWAP below"
     },
     {
      "tf": "15m",
-     "rsi": 37,
+     "rsi": 41,
      "macd": "bear",
-     "stoch": 2,
+     "stoch": 17,
      "st": -1,
      "extra": ""
     }
@@ -6740,12 +6790,12 @@
     "mayer": 0.7,
     "weeklyMacdBear": true,
     "supports": [],
-    "piGapPct": 14.9
+    "piGapPct": 14.6
    },
    "derivatives": {
-    "fundingRate": 0.000085,
+    "fundingRate": 0.0001,
     "coinbasePremium": {
-     "gap": 1.55,
+     "gap": -0.58,
      "signal": "⚪ trung tính"
     }
    },
@@ -6756,13 +6806,6 @@
    "qqe": {
     "tf": "4h",
     "candles": [
-     [
-      1794326400000,
-      4032.7,
-      4036.8,
-      4009,
-      4025.4
-     ],
      [
       1794340800000,
       4022.8,
@@ -8152,13 +8195,20 @@
      [
       1797192000000,
       3708.3,
-      3711,
+      3719,
       3702.1,
-      3705.4
+      3718.1
+     ],
+     [
+      1797206400000,
+      3715.2,
+      3725.2,
+      3684.9,
+      3687.7
      ]
     ],
     "long": [
-     1795348800000,
+     1795363200000,
      1795636800000,
      1796227200000,
      1796428800000,
@@ -8174,40 +8224,40 @@
    "tvSymbol": "OKX:XAUUSDT.P",
    "liveBase": "PAXG",
    "price": {
-    "last": 3705.41,
-    "change24h": -0.09,
-    "high24h": 3711.96,
-    "low24h": 3700.4
+    "last": 3687.71,
+    "change24h": -0.59,
+    "high24h": 3725.24,
+    "low24h": 3684.91
    },
    "council": {
-    "direction": "NEUTRAL",
+    "direction": "SHORT",
     "confidence": "low",
     "strengthLabel": "low",
     "calibrated": false,
     "decision": {
-     "choice": "NEUTRAL",
+     "choice": "SHORT",
      "scores": {
       "LONG": 0,
-      "SHORT": 0.114,
-      "NEUTRAL": 0.886
+      "SHORT": 0.23,
+      "NEUTRAL": 0.77
      },
-     "strength": 0.114,
+     "strength": 0.23,
      "strengthLabel": "low",
-     "agreement": 0.58,
+     "agreement": 0.61,
      "counterTrend": false,
      "calibrated": false
     },
-    "consensus": -0.114,
-    "agreement": 58,
+    "consensus": -0.23,
+    "agreement": 61,
     "counterTrend": false,
     "tiers": {
      "regime": {
       "dir": "SHORT",
-      "score": -0.482
+      "score": -0.477
      },
      "setup": {
-      "dir": "LONG",
-      "gated": true
+      "dir": "NEUTRAL",
+      "gated": false
      },
      "trigger": {
       "dir": "NEUTRAL",
@@ -8216,13 +8266,6 @@
     },
     "members": [
      {
-      "name": "Patterns",
-      "vote": 1,
-      "weight": 1.85,
-      "tier": "setup",
-      "dot": "green"
-     },
-     {
       "name": "Trend",
       "vote": -1,
       "weight": 2.47,
@@ -8230,11 +8273,18 @@
       "dot": "red"
      },
      {
+      "name": "Momentum",
+      "vote": 0.57,
+      "weight": 1.39,
+      "tier": "trigger",
+      "dot": "green"
+     },
+     {
       "name": "SMC",
-      "vote": 0.5,
+      "vote": -0.36,
       "weight": 1.53,
       "tier": "setup",
-      "dot": "green"
+      "dot": "red"
      },
      {
       "name": "Cycle",
@@ -8258,6 +8308,13 @@
       "dot": "red"
      },
      {
+      "name": "Volume",
+      "vote": -0.65,
+      "weight": 0.91,
+      "tier": "trigger",
+      "dot": "red"
+     },
+     {
       "name": "Macro",
       "vote": -1,
       "weight": 0.5,
@@ -8265,25 +8322,18 @@
       "dot": "red"
      },
      {
-      "name": "Volume",
-      "vote": 0.3,
-      "weight": 0.91,
-      "tier": "trigger",
+      "name": "Patterns",
+      "vote": 0.36,
+      "weight": 1.85,
+      "tier": "setup",
       "dot": "green"
      },
      {
       "name": "MeanReversion",
-      "vote": -0.3,
+      "vote": 0.3,
       "weight": 0.63,
       "tier": "setup",
-      "dot": "red"
-     },
-     {
-      "name": "Momentum",
-      "vote": -0.07,
-      "weight": 1.39,
-      "tier": "trigger",
-      "dot": "red"
+      "dot": "green"
      },
      {
       "name": "ETFFlow",
@@ -8309,35 +8359,36 @@
     ]
    },
    "expert": {
-    "verdict": "Khung lớn chưa rõ hướng — ưu tiên giao dịch ngắn theo intraday (SHORT), nhỏ size.",
+    "verdict": "3 khung đồng pha SHORT — thuận xu hướng, vào theo style.",
     "scalp": {
      "dir": "SHORT",
      "entry": [
-      3707,
-      3708
+      3705,
+      3710
      ],
-     "sl": 3710,
+     "sl": 3718,
      "tp": [
-      3706,
-      3702,
-      3696
+      3700,
+      3685,
+      3660
      ],
-     "rr": 2.17,
+     "rr": 2.18,
      "method": "fib",
      "fib": {
-      "f0": 3712,
-      "f382": 3706,
-      "f500": 3707,
-      "f618": 3708,
-      "f786": 3710,
-      "f100": 3702,
-      "ext1618": 3696
+      "f0": 3725,
+      "f382": 3700,
+      "f500": 3705,
+      "f618": 3710,
+      "f786": 3717,
+      "f100": 3685,
+      "ext1618": 3660
      },
      "meetsMinRR": true,
      "reasons": [
       "MACD−",
       "ST↓",
-      "VWAP↓"
+      "VWAP↓",
+      "RSI34"
      ]
     },
     "day": {
@@ -8346,82 +8397,137 @@
       3705,
       3710
      ],
-     "sl": 3715,
+     "sl": 3718,
      "tp": [
-      3698,
-      3690
+      3700,
+      3685,
+      3660
      ],
-     "rr": 2.6,
-     "method": "atr",
+     "rr": 2.12,
+     "method": "fib",
+     "fib": {
+      "f0": 3725,
+      "f382": 3700,
+      "f500": 3705,
+      "f618": 3710,
+      "f786": 3717,
+      "f100": 3685,
+      "ext1618": 3660
+     },
+     "meetsMinRR": true,
      "reasons": [
       "MACD−",
-      "ST↑",
+      "ST↓",
       "VWAP↓",
-      "RSI45"
+      "RSI32"
      ]
     },
-    "swing": null
+    "swing": {
+     "dir": "SHORT",
+     "entry": [
+      3729,
+      3752
+     ],
+     "sl": 3792,
+     "tp": [
+      3705,
+      3628,
+      3504
+     ],
+     "rr": 2.2,
+     "method": "fibonacci",
+     "fib": {
+      "f0": 3829,
+      "f382": 3705,
+      "f500": 3729,
+      "f618": 3752,
+      "f786": 3786,
+      "f100": 3628,
+      "ext1618": 3504
+     },
+     "meetsMinRR": true
+    }
    },
    "indicators": [
     {
      "tf": "1D",
-     "rsi": 47.69,
+     "rsi": 46.31,
      "macd": "bull",
-     "stoch": 52.47,
+     "stoch": 45.68,
      "st": "down",
      "extra": "ADX 20 · EMA death"
     },
     {
      "tf": "4H",
-     "rsi": 47.48,
+     "rsi": 42.69,
      "macd": "bull",
-     "stoch": 84.05,
+     "stoch": 6.94,
      "st": "down",
      "extra": "Ichi inside"
     },
     {
      "tf": "1H",
-     "rsi": 45,
+     "rsi": 32,
      "macd": "bear",
-     "stoch": 34,
-     "st": 1,
+     "stoch": 7,
+     "st": -1,
      "extra": "VWAP below"
     },
     {
      "tf": "15m",
-     "rsi": 46,
+     "rsi": 34,
      "macd": "bear",
-     "stoch": 34,
+     "stoch": 7,
      "st": -1,
      "extra": ""
     }
    ],
    "cycle": {
     "regime": "Pullback/bear-rally (giữa MA200W và MA50W)",
-    "ma200w": 3074.54,
-    "mayer": 0.9,
+    "ma200w": 3074.45,
+    "mayer": 0.89,
     "weeklyMacdBear": true,
     "supports": [
      {
       "ma": "MA200W",
-      "level": 3075,
-      "distPct": -17
+      "level": 3074,
+      "distPct": -16.6
      }
     ],
-    "piGapPct": 26
+    "piGapPct": 25.8
    },
    "derivatives": {
     "fundingRate": 0.00005,
     "coinbasePremium": {
-     "gap": -3.84,
+     "gap": -3.89,
      "signal": "⚪ trung tính"
     }
    },
    "levels": [
     {
-     "price": 3074.54,
+     "price": 3752,
+     "label": "Entry SHORT",
+     "color": "#ef4444"
+    },
+    {
+     "price": 3792,
+     "label": "SL",
+     "color": "#f59e0b"
+    },
+    {
+     "price": 3705,
+     "label": "TP1",
+     "color": "#3b82f6"
+    },
+    {
+     "price": 3074.45,
      "label": "MA200W",
      "color": "#a855f7"
+    },
+    {
+     "price": 3628,
+     "label": "Hỗ trợ",
+     "color": "#64748b"
     }
    ]
   }
@@ -8437,79 +8543,65 @@
   "etfMetrics": null,
   "sentiment": {
    "fearGreed": {
-    "value": 7,
+    "value": 6,
     "classification": "Extreme Fear",
     "history": [
      {
-      "value": 7,
-      "classification": "Extreme Fear"
-     },
-     {
-      "value": 7,
-      "classification": "Extreme Fear"
-     },
-     {
-      "value": 5,
-      "classification": "Extreme Fear"
-     },
-     {
-      "value": 5,
-      "classification": "Extreme Fear"
-     },
-     {
-      "value": 5,
-      "classification": "Extreme Fear"
-     },
-     {
-      "value": 7,
-      "classification": "Extreme Fear"
-     },
-     {
       "value": 6,
+      "classification": "Extreme Fear"
+     },
+     {
+      "value": 7,
+      "classification": "Extreme Fear"
+     },
+     {
+      "value": 7,
+      "classification": "Extreme Fear"
+     },
+     {
+      "value": 5,
+      "classification": "Extreme Fear"
+     },
+     {
+      "value": 5,
+      "classification": "Extreme Fear"
+     },
+     {
+      "value": 5,
+      "classification": "Extreme Fear"
+     },
+     {
+      "value": 7,
       "classification": "Extreme Fear"
      }
     ]
    },
-   "news": {
-    "source": "6551",
-    "articles": 30,
-    "scored": 26,
-    "avgScore": 14,
-    "longCount": 1,
-    "shortCount": 1,
-    "neutralCount": 24,
-    "net": "neutral",
-    "headlines": [
-     "Fed's Warsh may not be able to avoid the Cook case much longer",
-     "Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20?\nBrazil’s Lula has confirmed t",
-     "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi\nPrices for some metals h"
-    ]
-   },
+   "news": null,
    "community": {
     "source": "coingecko",
-    "upPct": 76,
-    "downPct": 24,
+    "upPct": 74.1,
+    "downPct": 25.9,
     "net": "long"
    },
-   "divergence": "rumor_bull_news_bear"
+   "divergence": null
   },
   "breadth": {
    "count": 12,
-   "green": 2,
-   "pctGreen": 17,
-   "avgChange": -0.32,
-   "btcChange": -0.21,
-   "avgAltChange": -0.33,
-   "altsOutperform": false
+   "green": 4,
+   "pctGreen": 33,
+   "avgChange": -0.12,
+   "btcChange": -1,
+   "avgAltChange": -0.04,
+   "altsOutperform": true
   },
   "macro": {
-   "btcDominance": 55.21,
-   "ethDominance": 10.34,
-   "usdtDominance": 9.86,
-   "usdcDominance": 4,
-   "stablecoinDominance": 13.86,
-   "totalMarketCapUsd": 1740737216530,
-   "mcapChange24h": -4.49,
+   "btcDominance": 55.07,
+   "ethDominance": 10.38,
+   "usdtDominance": 9.92,
+   "usdcDominance": 4.02,
+   "stablecoinDominance": 13.94,
+   "totalMarketCapUsd": 1731460428998,
+   "mcapChange24h": -5,
    "interpretation": "Stablecoin dominance cao → tiền đứng ngoài, tâm lý risk-off (thận trọng với alt)"
   },
   "macroEvents": [
@@ -8548,10 +8640,6 @@
    }
   ],
   "fundingHistory": [
-   {
-    "time": 1795824000,
-    "rate": 0.000084
-   },
    {
     "time": 1795852800,
     "rate": 0.000026
@@ -8739,6 +8827,10 @@
    {
     "time": 1797177600,
     "rate": 0.000018
+   },
+   {
+    "time": 1797206400,
+    "rate": -0.000012
    }
   ],
   "paper": {
@@ -9920,8 +10012,8 @@
    "total": 7,
    "verdict": "ĐÁY MẠNH",
    "active": [
-    "Mayer 0.69",
-    "F&G 7",
+    "Mayer 0.68",
+    "F&G 6",
     "Cửa sổ đáy 2026-10-07→2027-01-15"
    ],
    "halving": {
