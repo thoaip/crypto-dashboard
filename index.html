@@ -979,6 +979,8 @@ const txSgn = v => `${v>=0?"+":""}${v.toFixed(2)}%`;
 const txUsd = v => (v<0?"−":"")+"$"+fp(Math.abs(Math.round(v*100)/100));
 const txIso = s => String(s||"").replace("T"," ").slice(5,16);
 // giờ Việt Nam "07/11 13:11" từ ISO UTC
+// ngày PM quyết định (giờ VN); tradeDate là nến vừa đóng = hôm trước
+const txDay = x => { const t=Date.parse(x.at||""); return t?new Date(t+7*3600e3).toISOString().slice(0,10):String(x.tradeDate||""); };
 const txVn = s => { const t=Date.parse(s); if(!t) return ""; const d=new Date(t+7*3600e3).toISOString(); return `${d.slice(8,10)}/${d.slice(5,7)} ${d.slice(11,16)}`; };
 
 function txCanvas(cv){
@@ -1141,10 +1143,10 @@ function txWire(){
   if(!rows.length){ $("txWire").innerHTML=`<span class="ts">chưa có lần chạy nào</span>`; return; }
   $("txWire").innerHTML=rows.map(x=>{
     const ts=`<span class="ts">${escHtml(txIso(x.at))}Z</span>`;
-    if(x.error) return `${ts} <span class="er">ERR</span> <span class="am">[${escHtml(x.stage||"run")}]</span> ${escHtml(x.tradeDate)} ${escHtml(String(x.error).slice(0,160))}`;
+    if(x.error) return `${ts} <span class="er">ERR</span> <span class="am">[${escHtml(x.stage||"run")}]</span> ${escHtml(txDay(x))} ${escHtml(String(x.error).slice(0,160))}`;
     const o=x.order?txOrderTxt(x.order):"no-order";
     const pos=txIsPerp()?`→ <b style="color:${txSideCol(x.perpSide)}">${escHtml(x.perpSide||"—")}</b>`:`expo ${Math.round((x.exposureBefore||0)*100)}→${Math.round((x.exposureAfter||0)*100)}%`;
-    return `${ts} <span class="ok">RUN</span> ${escHtml(x.tradeDate)} <b style="color:${txCol(x.signal)}">${escHtml(x.signal)}</b> px ${fp(x.price)} ${pos} ${o}`;
+    return `${ts} <span class="ok">RUN</span> ${escHtml(txDay(x))} <b style="color:${txCol(x.signal)}">${escHtml(x.signal)}</b> px ${fp(x.price)} ${pos} ${o}`;
   }).join("\n");
 }
 
@@ -1152,7 +1154,7 @@ function txExec(){
   const rec=(tx.data.recent||[]).filter(x=>x.signal), perp=txIsPerp();
   if(!rec.length){ $("txExec").innerHTML=`<div class="tx-empty">Chưa có quyết định nào.</div>`; return; }
   $("txExec").innerHTML=`<table class="tx-exec"><thead><tr><th>NGÀY</th><th>XẾP HẠNG</th><th>GIÁ</th><th>${perp?"VỊ THẾ":"TỈ TRỌNG"}</th><th>LỆNH</th><th class="n">EQUITY</th></tr></thead><tbody>`+
-    rec.map(x=>`<tr><td class="tx-dim">${escHtml(x.tradeDate)}</td><td><span class="tx-rt" style="--c:${txCol(x.signal)}">${escHtml(x.signal)}</span></td>`+
+    rec.map(x=>`<tr><td class="tx-dim">${escHtml(txDay(x))}</td><td><span class="tx-rt" style="--c:${txCol(x.signal)}">${escHtml(x.signal)}</span></td>`+
       `<td>$${fp(Math.round(x.price))}</td><td>${perp?`<span style="color:${txSideCol(x.perpSide)}">${escHtml(x.perpSide||"—")}</span>`:`${Math.round((x.exposureBefore||0)*100)}% → ${Math.round((x.exposureAfter||0)*100)}%`}</td>`+
       `<td>${x.order?`<span style="color:${x.order.side==="BUY"?"#3dff8f":"#ff4d6d"}">${escHtml(txOrderTxt(x.order))}</span>`:`<span class="tx-dim">—</span>`}</td>`+
       `<td class="n">$${fp(Math.round(x.equity))}</td></tr>`).join("")+`</tbody></table>`;
@@ -1197,8 +1199,8 @@ function txMarquee(){
   const items=[`<em>${A.tab}</em>`,`<em>BTC</em> ${tx.livePrice?"$"+fp(tx.livePrice):"—"}`,`<em>RATING</em> <b style="color:${txCol(d&&d.signal)}">${escHtml(d&&d.signal||"—")}</b>`,
     `<em>EQUITY</em> $${fp(Math.round(eq))}`,`<em>VS HOLD</em> ${txSgn(txPct(eq,txHold()))}`,
     ...(txIsPerp()&&ta.perp?[`<em>VỊ THẾ</em> <b style="color:${txSideCol(ta.perp.side)}">${ta.perp.side} ${ta.perp.leverage}×</b>`]:[]),
-    ...(ta.recent||[]).slice(0,8).map(x=>x.error?`<em>${escHtml(x.tradeDate)}</em> <span style="color:#ff4d6d">LỖI ${escHtml(x.stage||"")}</span>`
-      :`<em>${escHtml(x.tradeDate)}</em> <b style="color:${txCol(x.signal)}">${escHtml(x.signal)}</b> @ $${fp(Math.round(x.price))}`)];
+    ...(ta.recent||[]).slice(0,8).map(x=>x.error?`<em>${escHtml(txDay(x))}</em> <span style="color:#ff4d6d">LỖI ${escHtml(x.stage||"")}</span>`
+      :`<em>${escHtml(txDay(x))}</em> <b style="color:${txCol(x.signal)}">${escHtml(x.signal)}</b> @ $${fp(Math.round(x.price))}`)];
   const one=items.map(s=>`<span>${s}</span>`).join("");
   $("txMarq").innerHTML=one+one; // nhân đôi để cuộn liền mạch (translateX −50%)
 }
@@ -1668,7 +1670,7 @@ function txShell(err){
   tx.upd=upd; txPopBind();
   const d=tx.data.lastOk||tx.data.last;
   $("txCore").innerHTML=d?`<div class="r" style="--c:${txCol(d.signal)}">${escHtml((d.signal||"—").toUpperCase())}</div>`+
-    `<div class="m">PM · ${escHtml(d.tradeDate||"")} · ${txIsPerp()?`PERP ${escHtml((tx.data.perp&&tx.data.perp.side)||"—")}`:`SPOT ${Math.round((d.exposureAfter||0)*100)}%`}</div>`:"";
+    `<div class="m">PM · ${escHtml(txDay(d))} · ${txIsPerp()?`PERP ${escHtml((tx.data.perp&&tx.data.perp.side)||"—")}`:`SPOT ${Math.round((d.exposureAfter||0)*100)}%`}</div>`:"";
   $("txShellMeta").textContent=tx.agents.length?`· kéo để xoay · bấm nút hoặc thẻ để đọc tóm tắt`:"· kéo để xoay";
   tx.err=err; txDetail();
 }
